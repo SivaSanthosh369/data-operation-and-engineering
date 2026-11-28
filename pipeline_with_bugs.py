@@ -82,22 +82,35 @@ def normalize_gestational_age(ga_raw):
     if pd.isna(ga_raw):
         return np.nan
 
-
-
     ga_str = str(ga_raw).strip().lower()
 
-    match = re.match(r"(\d+)w(\d+)d", ga_str) #26w6d
+    match = re.match(r"(\d+)w(\d+)d", ga_str)
     if match:
         weeks, days = int(match.group(1)), int(match.group(2))
-        return weeks + days // 7  # convert extra days into a fraction of a week
+        #modified from floor division rounding off to two decimal digits
+        return weeks + round(days/7,2)  # convert extra days into a fraction of a week
 
-    match = re.match(r"(\d+)\s*weeks?", ga_str) #18 week/18 weeks
+    match = re.match(r"(\d+)\s*weeks?", ga_str)
     if match:
         return float(match.group(1))
 
     try:
+        value = float(ga_str)
+    except ValueError as e:
+        print("error while datatype conversion")
+        return np.nan
+
+    # Negative values are invalid
+    if value < 0:
+        return np.nan
+
+    # Values greater than 40 are assumed to be days
+    if value > 40:
+        return float(round(value / 7, 2))        
+
+    try:
         return float(ga_str)
-    except ValueError:
+    except ValueError as e:
         return np.nan
 
 
