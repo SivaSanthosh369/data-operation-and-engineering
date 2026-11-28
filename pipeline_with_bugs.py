@@ -236,22 +236,33 @@ def flag_high_risk(merged, clinic_thresholds):
     NOTE: this currently runs nightly against ~450 studies. Ops wants to
     point it at the full historical archive (~500K studies) next quarter.
     """
-    flags = []
-    for i in range(len(merged)):
-        row = merged.iloc[i]
-        threshold = None
-        for clinic_row in clinic_thresholds.itertuples():
-            if clinic_row.clinic_id == row["clinic_id"]:
-                threshold = clinic_row.min_ga_weeks
-                break
-        is_flagged = (
-            pd.notna(row["gestational_age_weeks"])
-            and threshold is not None
-            and row["gestational_age_weeks"] < threshold
-        )
-        flags.append(is_flagged)
+    # flags = []
+    # for i in range(len(merged)):
+    #     row = merged.iloc[i]
+    #     threshold = None
+    #     for clinic_row in clinic_thresholds.itertuples():
+    #         if clinic_row.clinic_id == row["clinic_id"]:
+    #             threshold = clinic_row.min_ga_weeks
+    #             break
+    #     is_flagged = (
+    #         pd.notna(row["gestational_age_weeks"])
+    #         and threshold is not None
+    #         and row["gestational_age_weeks"] < threshold
+    #     )
+    #     flags.append(is_flagged)
+    # merged = merged.copy()
+    # merged["early_review_flag"] = flags
+    # return merged
     merged = merged.copy()
-    merged["early_review_flag"] = flags
+
+    # Create a lookup series
+    threshold_lookup_map = clinic_thresholds.set_index("clinic_id")["min_ga_weeks"]
+
+    # Look up the threshold for each ID and compare it with original_val
+    merged["early_review_flag"] = (
+        merged["gestational_age_weeks"] < merged["clinic_id"].map(threshold_lookup_map)
+    ).fillna(False)
+
     return merged
 
 
