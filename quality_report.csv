@@ -1,0 +1,26 @@
+record_id,issue_type,column_name,original_value,error_detail,action_taken,review_status
+STU-00121,data type error,gestational_age_weeks,-4.0,negative number in non negative column,set to NaN,needs review
+STU-00076,data type error,gestational_age_weeks,-4.0,negative number in non negative column,set to NaN,needs review
+STU-00419,data type error,gestational_age_weeks,-4.0,negative number in non negative column,set to NaN,needs review
+STU-00091,json structure,notes,"{""twin"": false, ""presentation"": ""transverse"",}",Expecting property name enclosed in double quotes: line 1 column 46 (char 45),repaired,needs review
+STU-00188,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic""","Expecting ',' delimiter: line 1 column 43 (char 42)",repaired,needs review
+STU-00120,json structure,notes,"{""twin"": false, ""presentation"": ""breech""","Expecting ',' delimiter: line 1 column 41 (char 40)",repaired,needs review
+STU-00215,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic"",}",Expecting property name enclosed in double quotes: line 1 column 44 (char 43),repaired,needs review
+STU-00165,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic"",}",Expecting property name enclosed in double quotes: line 1 column 44 (char 43),repaired,needs review
+STU-00422,json structure,notes,"{""twin"": false, ""presentation"": ""breech"",}",Expecting property name enclosed in double quotes: line 1 column 42 (char 41),repaired,needs review
+STU-00301,json structure,notes,"{""twin"": false, ""presentation"": ""breech""","Expecting ',' delimiter: line 1 column 41 (char 40)",repaired,needs review
+STU-00339,json structure,notes,"{""twin"": true, ""presentation"": ""transverse"",}",Expecting property name enclosed in double quotes: line 1 column 45 (char 44),repaired,needs review
+STU-00251,json structure,notes,"{""twin"": false, ""presentation"": ""breech"",}",Expecting property name enclosed in double quotes: line 1 column 42 (char 41),repaired,needs review
+STU-00208,json structure,notes,"{""twin"": false, ""presentation"": ""transverse""","Expecting ',' delimiter: line 1 column 45 (char 44)",repaired,needs review
+STU-00074,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic"",}",Expecting property name enclosed in double quotes: line 1 column 44 (char 43),repaired,needs review
+STU-00364,json structure,notes,"{""twin"": false, ""presentation"": ""transverse""","Expecting ',' delimiter: line 1 column 45 (char 44)",repaired,needs review
+STU-00237,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic""","Expecting ',' delimiter: line 1 column 43 (char 42)",repaired,needs review
+STU-00432,json structure,notes,"{""twin"": false, ""presentation"": ""transverse"",}",Expecting property name enclosed in double quotes: line 1 column 46 (char 45),repaired,needs review
+STU-00429,json structure,notes,"{""twin"": false, ""presentation"": ""breech"",}",Expecting property name enclosed in double quotes: line 1 column 42 (char 41),repaired,needs review
+STU-00043,json structure,notes,"{""twin"": false, ""presentation"": ""breech"",}",Expecting property name enclosed in double quotes: line 1 column 42 (char 41),repaired,needs review
+STU-00274,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic"",}",Expecting property name enclosed in double quotes: line 1 column 44 (char 43),repaired,needs review
+STU-00055,json structure,notes,"{""twin"": false, ""presentation"": ""transverse""","Expecting ',' delimiter: line 1 column 45 (char 44)",repaired,needs review
+STU-00122,json structure,notes,"{""twin"": false, ""presentation"": ""breech"",}",Expecting property name enclosed in double quotes: line 1 column 42 (char 41),repaired,needs review
+STU-00116,json structure,notes,"{""twin"": false, ""presentation"": ""transverse""","Expecting ',' delimiter: line 1 column 45 (char 44)",repaired,needs review
+STU-00320,json structure,notes,"{""twin"": false, ""presentation"": ""cephalic"",}",Expecting property name enclosed in double quotes: line 1 column 44 (char 43),repaired,needs review
+STU-00008,json structure,notes,"{""twin"": false, ""presentation"": ""breech""","Expecting ',' delimiter: line 1 column 41 (char 40)",repaired,needs review

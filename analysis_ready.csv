@@ -1,0 +1,385 @@
+patient_id,clinic_id,scan_date,maternal_age,risk_flag,birth_weight_g,outcome,gestational_age_weeks,delivery_context,scan_date,bpd_mm,hc_mm,ac_mm,fl_mm,device_manufacturer,sonographer_id,image_path,early_review_flag
+PT-1361,CLN-04,2025-09-24,41,Yes,,,26.86,{},2025-09-24,69.90,246.30,75.80,40.50,Canon Medical,SG-04,/scans/2025/09/STU-00361_01.png,False
+,CLN-04,2024-01-01,31,Yes,3129.00,Live Birth,23.86,{},2024-01-01,59.30,206.10,65.10,34.60,Samsung,SG-11,/scans/2024/01/STU-00160_02.png,False
+PT-1091,CLN-05,2025-11-27,32,Low,3644.00,Stillbirth,24.29,"{'twin': False, 'presentation': 'transverse'}",2025-11-27,66.00,231.10,62.50,36.20,Canon Medical,SG-15,/scans/2025/11/STU-00091_02.png,False
+PT-1297,CLN-02,2025-06-01,36,High,3100.00,Live Birth,25.14,{},2025-06-01,59.20,209.00,63.00,36.00,Samsung,SG-13,/scans/2025/06/STU-00297_01.png,False
+PT-1068,CLN-05,2024-06-03,28,No,3194.00,Live Birth,26.00,"{'twin': False, 'presentation': 'transverse'}",2024-06-03,61.70,221.40,69.10,41.30,Samsung,SG-06,/scans/2024/06/STU-00068_02.png,False
+PT-1386,CLN-07,2024-07-21,28,Yes,3035.00,Stillbirth,26.50,{},2024-07-21,63.90,223.20,73.50,40.00,GE Healthcare,SG-04,/scans/2024/07/STU-00386_03.png,False
+PT-1063,CLN-07,2024-09-18,31,Yes,3383.00,Stillbirth,37.70,{},2024-09-18,85.20,304.30,95.60,54.40,Canon Medical,SG-14,/scans/2024/09/STU-00063_02.png,False
+PT-1188,CLN-06,2025-05-20,25,No,3338.00,Live Birth,29.80,"{'twin': False, 'presentation': 'cephalic'}",2025-05-20,72.40,254.50,80.10,44.00,Samsung,SG-12,/scans/2025/05/STU-00188_03.png,False
+PT-1005,CLN-07,2024-11-10,37,Yes,3069.00,Live Birth,20.40,"{'twin': False, 'presentation': 'breech'}",2024-11-10,59.10,202.40,62.40,32.30,Canon Medical,SG-12,/scans/2024/11/STU-00005_03.png,False
+PT-1408,CLN-07,2025-02-24,27,Normal,2235.00,Live Birth,28.70,{},2025-02-24,73.30,260.70,73.40,41.00,Philips,SG-12,,False
+PT-1066,CLN-03,2024-07-21,21,,2598.00,Live Birth,19.14,{},2024-07-21,48.80,172.20,57.60,31.90,Samsung,SG-02,/scans/2024/07/STU-00066_02.png,False
+PT-1398,CLN-05,2025-03-09,37,Yes,3342.00,Stillbirth,31.00,"{'twin': False, 'presentation': 'breech'}",2025-03-09,76.40,261.00,78.30,48.70,Canon Medical,SG-14,/scans/2025/03/STU-00398_03.png,False
+PT-1287,CLN-03,2025-02-05,23,Low,3170.00,Live Birth,21.57,"{'twin': False, 'presentation': 'cephalic'}",2025-02-05,61.00,211.80,62.40,32.60,Philips,SG-13,/scans/2025/02/STU-00287_02.png,False
+PT-1319,CLN-02,2025-01-14,29,Normal,3996.00,Live Birth,25.57,{},2025-01-14,64.00,224.30,67.30,42.20,GE Healthcare,SG-09,/scans/2025/01/STU-00319_03.png,False
+PT-1225,CLN-02,2025-02-02,24,Yes,3585.00,Live Birth,24.29,{},2025-02-02,54.30,190.70,57.00,30.60,Samsung,SG-13,/scans/2025/02/STU-00225_03.png,False
+PT-1383,CLN-04,2024-01-07,36,No,2400.00,Stillbirth,24.29,{},2024-01-07,61.80,212.20,65.80,37.00,Philips,SG-15,/scans/2024/01/STU-00383_02.png,False
+PT-1246,CLN-01,2025-08-18,19,No,,,32.70,{},2025-08-18,82.40,286.00,83.10,47.50,GE Healthcare,SG-12,/scans/2025/08/STU-00246_02.png,False
+PT-1293,CLN-04,2025-11-04,26,Normal,3319.00,Live Birth,25.43,{},2025-11-04,67.60,239.20,79.10,34.40,Canon Medical,SG-07,/scans/2025/11/STU-00293_02.png,False
+PT-1032,CLN-03,2024-09-14,25,Yes,,,23.86,{},2024-09-14,64.30,229.90,67.30,41.50,Samsung,SG-06,/scans/2024/09/STU-00032_01.png,False
+PT-1006,CLN-03,2025-02-12,35,No,,,21.71,"{'twin': False, 'presentation': 'cephalic'}",2025-02-12,55.60,189.50,64.90,38.80,Philips,SG-01,/scans/2025/02/STU-00006_01.png,False
+PT-1448,CLN-07,2025-04-23,22,No,,,22.14,"{'twin': False, 'presentation': 'transverse'}",2025-04-23,60.50,215.00,61.30,34.60,GE Healthcare,SG-13,/scans/2025/04/STU-00448_02.png,False
+PT-1300,CLN-03,2025-06-26,36,Normal,3321.00,Live Birth,18.00,{},2025-06-26,54.20,193.70,54.00,28.10,Canon Medical,SG-11,/scans/2025/06/STU-00300_03.png,False
+PT-1356,CLN-04,2025-05-01,19,Low,2876.00,Stillbirth,13.00,{},2025-05-01,45.00,151.00,42.10,23.50,GE Healthcare,SG-05,/scans/2025/05/STU-00356_02.png,True
+PT-1018,CLN-05,2024-07-13,18,No,4525.00,Live Birth,16.14,{},2024-07-13,48.00,164.80,48.20,26.70,Samsung,SG-05,/scans/2024/07/STU-00018_01.png,True
+PT-1271,CLN-04,2024-01-26,18,Yes,,,29.29,{},2024-01-26,72.50,258.80,74.70,41.50,GE Healthcare,SG-11,/scans/2024/01/STU-00271_01.png,False
+PT-1129,CLN-06,2025-11-04,35,Yes,3170.00,Live Birth,19.20,{},2025-11-04,56.50,201.60,57.80,26.80,Philips,SG-02,/scans/2025/11/STU-00129_02.png,False
+PT-1165,CLN-01,2024-12-12,32,,,,25.00,"{'twin': False, 'presentation': 'cephalic'}",2024-12-12,62.30,227.70,67.40,38.50,Canon Medical,SG-12,/scans/2024/12/STU-00165_03.png,False
+PT-1258,CLN-06,2024-05-13,42,Yes,,,17.43,"{'twin': False, 'presentation': 'transverse'}",2024-05-13,53.60,192.50,51.10,27.20,Samsung,SG-10,/scans/2024/05/STU-00258_02.png,True
+PT-1285,CLN-01,2024-11-14,35,Yes,3590.00,Live Birth,30.71,{},2024-11-14,76.30,260.80,73.80,43.80,Canon Medical,SG-14,/scans/2024/11/STU-00285_02.png,False
+PT-1423,CLN-05,2024-03-12,19,Normal,3295.00,Live Birth,20.43,{},2024-03-12,57.60,201.60,57.60,30.40,Philips,SG-14,/scans/2024/03/STU-00423_01.png,False
+PT-1181,CLN-04,2024-04-30,22,No,3492.00,Stillbirth,21.00,{},2024-04-30,53.60,184.20,61.20,34.00,Philips,SG-10,/scans/2024/04/STU-00181_01.png,True
+PT-1172,CLN-04,2024-05-27,36,Low,3190.00,Live Birth,18.86,{},2024-05-27,52.50,184.60,59.10,29.30,Samsung,SG-11,/scans/2024/05/STU-00172_02.png,True
+PT-1133,CLN-02,2025-04-13,33,Yes,,,17.50,{},2025-04-13,54.70,190.70,47.90,29.10,Canon Medical,SG-02,/scans/2025/04/STU-00133_01.png,True
+PT-1345,CLN-05,2024-12-17,41,Normal,3262.00,Live Birth,28.86,{},2024-12-17,71.00,258.40,71.70,44.60,Samsung,SG-03,/scans/2024/12/STU-00345_01.png,False
+PT-1219,CLN-04,2025-09-05,37,High,2954.00,Live Birth,27.00,{},2025-09-05,72.60,256.90,73.40,39.40,Philips,SG-06,/scans/2025/09/STU-00219_01.png,False
+PT-1417,CLN-01,2024-05-17,39,Yes,3202.00,Live Birth,8.20,"{'twin': False, 'presentation': 'breech'}",2024-05-17,33.70,118.20,32.80,16.30,Canon Medical,SG-05,/scans/2024/05/STU-00417_01.png,True
+PT-1384,CLN-07,2025-06-12,21,Yes,2530.00,Live Birth,25.43,{},2025-06-12,68.80,240.80,73.80,37.60,Philips,SG-13,/scans/2025/06/STU-00384_03.png,False
+PT-1433,CLN-05,2025-04-04,38,Yes,,,24.71,{},2025-04-04,61.40,217.70,60.80,38.30,Philips,SG-08,/scans/2025/04/STU-00433_01.png,False
+PT-1376,CLN-07,2025-10-03,27,Yes,2410.00,Live Birth,19.14,{},2025-10-03,55.00,191.20,64.50,30.90,Philips,SG-14,/scans/2025/10/STU-00376_02.png,True
+PT-1438,CLN-04,2025-07-29,33,Yes,3690.00,Stillbirth,22.14,{},2025-07-29,56.90,203.60,61.80,31.60,Samsung,SG-10,/scans/2025/07/STU-00438_02.png,False
+PT-1262,CLN-06,2025-01-03,42,No,3384.00,Live Birth,20.00,"{'twin': False, 'presentation': 'transverse'}",2025-01-03,57.40,202.70,55.90,30.90,Canon Medical,SG-04,,False
+PT-1292,CLN-06,2025-01-26,29,Yes,,,28.43,"{'twin': False, 'presentation': 'breech'}",2025-01-26,69.20,242.50,79.30,40.10,Philips,SG-01,/scans/2025/01/STU-00292_01.png,False
+PT-1190,CLN-07,2024-06-19,30,Yes,,,25.86,{},2024-06-19,67.90,235.20,68.10,41.10,Philips,SG-14,/scans/2024/06/STU-00190_02.png,False
+PT-1290,CLN-02,2024-05-22,3,,,,24.60,{},2024-05-22,64.20,223.50,69.90,33.70,Samsung,SG-11,/scans/2024/05/STU-00290_03.png,False
+PT-1163,CLN-03,2024-06-20,30,Low,4084.00,Live Birth,15.00,"{'twin': False, 'presentation': 'cephalic'}",2024-06-20,47.20,160.50,43.40,28.10,Canon Medical,SG-15,/scans/2024/06/STU-00163_02.png,True
+PT-1272,CLN-05,2025-12-25,35,Normal,3140.00,Live Birth,11.20,"{'twin': False, 'presentation': 'transverse'}",2025-12-25,37.50,129.10,36.50,19.00,Philips,SG-05,/scans/2025/12/STU-00272_03.png,True
+PT-1422,CLN-05,2025-08-10,36,No,4605.00,Live Birth,30.29,"{'twin': False, 'presentation': 'breech'}",2025-08-10,72.10,252.10,83.60,43.50,GE Healthcare,SG-02,/scans/2025/08/STU-00422_01.png,False
+PT-1422,CLN-05,2025-08-10,36,No,4605.00,Live Birth,30.29,"{'twin': False, 'presentation': 'breech'}",2025-08-10,74.40,260.60,82.00,39.90,GE Healthcare,SG-04,/scans/2025/08/STU-00422_02.png,False
+PT-1224,CLN-03,2025-08-14,28,,,,20.43,"{'twin': False, 'presentation': 'transverse'}",2025-08-14,58.70,210.90,55.40,28.00,Canon Medical,SG-11,/scans/2025/08/STU-00224_03.png,False
+PT-1359,CLN-06,2024-07-07,40,,2587.00,Live Birth,36.14,{},2024-07-07,82.50,294.00,87.50,55.10,Canon Medical,SG-12,/scans/2024/07/STU-00359_02.png,False
+PT-1351,CLN-05,2025-06-11,21,No,2779.00,Stillbirth,10.43,{},2025-06-11,39.60,140.90,37.40,19.80,GE Healthcare,SG-04,/scans/2025/06/STU-00351_02.png,True
+PT-1400,CLN-02,2025-11-09,34,Yes,2762.00,Stillbirth,25.60,{},2025-11-09,60.40,213.20,63.40,34.80,Canon Medical,SG-11,/scans/2025/11/STU-00400_01.png,False
+PT-1247,CLN-01,2024-05-08,19,Low,3492.00,Stillbirth,19.30,{},2024-05-08,57.10,204.30,58.10,31.00,Canon Medical,SG-09,/scans/2024/05/STU-00247_02.png,False
+PT-1405,CLN-02,2024-02-18,3,Low,,,21.14,"{'twin': False, 'presentation': 'cephalic'}",2024-02-18,52.70,186.00,54.10,30.80,Canon Medical,SG-06,/scans/2024/02/STU-00405_01.png,False
+PT-1192,CLN-06,2024-09-11,41,No,3641.00,Stillbirth,22.40,{},2024-09-11,56.30,201.50,56.20,36.50,Philips,SG-06,/scans/2024/09/STU-00192_02.png,False
+PT-1307,CLN-03,2025-12-13,39,,3392.00,Live Birth,29.80,{},2025-12-13,72.80,259.10,77.90,42.10,Canon Medical,SG-01,/scans/2025/12/STU-00307_02.png,False
+PT-1007,CLN-01,2024-12-04,39,Yes,2220.00,Live Birth,31.20,"{'twin': False, 'presentation': 'breech'}",2024-12-04,73.00,256.20,81.80,47.10,Canon Medical,SG-14,/scans/2024/12/STU-00007_02.png,False
+PT-1331,CLN-02,2025-01-25,24,Yes,3113.00,Live Birth,29.00,{},2025-01-25,67.60,236.10,76.20,42.70,Canon Medical,SG-05,/scans/2025/01/STU-00331_03.png,False
+PT-1295,CLN-07,2024-10-13,36,Yes,3234.00,Stillbirth,22.00,"{'twin': False, 'presentation': 'transverse'}",2024-10-13,55.50,193.30,58.70,38.50,Samsung,SG-09,/scans/2024/10/STU-00295_01.png,False
+PT-1344,CLN-02,2024-01-31,23,Yes,3668.00,Stillbirth,32.57,{},2024-01-31,78.30,276.70,79.00,44.10,Canon Medical,SG-08,/scans/2024/01/STU-00344_02.png,False
+PT-1108,CLN-03,2024-05-26,19,No,3563.00,Stillbirth,23.57,{},2024-05-26,63.00,223.60,66.40,32.60,Canon Medical,SG-07,/scans/2024/05/STU-00108_02.png,False
+PT-1301,CLN-02,2025-06-16,25,,,,32.86,"{'twin': False, 'presentation': 'breech'}",2025-06-16,77.10,270.90,86.10,44.60,Philips,SG-01,/scans/2025/06/STU-00301_02.png,False
+PT-1304,CLN-04,2024-07-01,26,Yes,3124.00,Live Birth,27.10,"{'twin': False, 'presentation': 'cephalic'}",2024-07-01,71.20,250.40,72.10,45.30,Canon Medical,SG-11,/scans/2024/07/STU-00304_02.png,False
+PT-1418,CLN-03,2024-03-25,24,High,3197.00,Live Birth,28.50,"{'twin': False, 'presentation': 'breech'}",2024-03-25,72.60,250.90,73.00,39.50,Samsung,SG-04,/scans/2024/03/STU-00418_03.png,False
+PT-1214,CLN-05,2025-04-28,18,Yes,3544.00,Stillbirth,29.14,{},2025-04-28,72.80,259.70,73.30,43.40,Philips,SG-10,/scans/2025/04/STU-00214_02.png,False
+PT-1059,CLN-01,2025-02-24,29,Yes,3104.00,Stillbirth,19.71,"{'twin': False, 'presentation': 'cephalic'}",2025-02-24,49.30,178.80,55.20,30.60,GE Healthcare,SG-13,/scans/2025/02/STU-00059_03.png,False
+PT-1340,CLN-01,2024-07-04,28,Normal,,,19.00,{},2024-07-04,54.50,191.50,52.40,29.10,Samsung,SG-01,/scans/2024/07/STU-00340_02.png,False
+PT-1079,CLN-04,2025-02-13,39,Yes,2555.00,Live Birth,19.14,{},2025-02-13,54.00,189.20,46.20,29.80,Samsung,SG-11,/scans/2025/02/STU-00079_01.png,True
+PT-1316,CLN-02,2024-12-17,29,Yes,2811.00,Live Birth,16.43,{},2024-12-17,50.00,180.00,50.60,24.00,Canon Medical,SG-07,,True
+PT-1294,CLN-05,2025-05-25,29,No,2700.00,Live Birth,19.90,{},2025-05-25,55.50,190.30,54.90,33.70,GE Healthcare,SG-14,/scans/2025/05/STU-00294_03.png,True
+PT-1296,CLN-05,2024-12-05,19,Yes,3107.00,Stillbirth,22.86,"{'twin': False, 'presentation': 'transverse'}",2024-12-05,56.00,199.60,62.20,36.40,GE Healthcare,SG-05,/scans/2024/12/STU-00296_03.png,False
+PT-1019,CLN-06,2025-02-22,34,,3279.00,Stillbirth,35.30,"{'twin': False, 'presentation': 'breech'}",2025-02-22,83.50,292.10,92.40,48.80,Samsung,SG-10,/scans/2025/02/STU-00019_02.png,False
+PT-1339,CLN-02,2025-06-01,41,No,2821.00,Stillbirth,16.00,"{'twin': True, 'presentation': 'transverse'}",2025-06-01,50.00,177.20,47.20,24.60,Canon Medical,SG-08,/scans/2025/06/STU-00339_03.png,True
+PT-1103,CLN-05,2025-06-01,22,Yes,,,27.14,{},2025-06-01,65.20,225.50,65.20,39.00,Canon Medical,SG-07,/scans/2025/06/STU-00103_02.png,False
+PT-1440,CLN-06,2024-01-29,22,,,,26.14,{},2024-01-29,60.90,217.60,72.20,40.40,GE Healthcare,SG-15,/scans/2024/01/STU-00440_01.png,False
+PT-1352,CLN-06,2024-11-03,29,,,,19.00,"{'twin': False, 'presentation': 'breech'}",2024-11-03,55.50,194.30,57.50,28.20,Philips,SG-04,/scans/2024/11/STU-00352_01.png,False
+PT-1447,CLN-07,2024-03-24,32,,2744.00,Live Birth,22.00,{},2024-03-24,64.10,225.30,62.00,33.10,Philips,SG-11,/scans/2024/03/STU-00447_01.png,False
+PT-1147,CLN-07,2024-04-15,34,Yes,,,20.86,{},2024-04-15,58.30,207.70,59.00,35.90,Philips,SG-12,/scans/2024/04/STU-00147_03.png,False
+PT-1081,CLN-03,2025-01-05,32,Low,3076.00,Stillbirth,24.20,"{'twin': False, 'presentation': 'breech'}",2025-01-05,56.70,192.40,71.30,39.70,GE Healthcare,SG-09,/scans/2025/01/STU-00081_03.png,False
+PT-1047,CLN-03,2025-08-24,27,High,,,27.10,{},2025-08-24,69.00,250.90,73.50,42.00,Samsung,SG-14,,False
+PT-1251,CLN-06,2025-03-01,36,No,,,33.57,"{'twin': False, 'presentation': 'breech'}",2025-03-01,85.20,294.90,85.50,48.30,GE Healthcare,SG-04,/scans/2025/03/STU-00251_03.png,False
+PT-1166,CLN-06,2024-10-15,35,Yes,,,34.71,{},2024-10-15,83.10,282.70,86.90,48.70,Canon Medical,SG-03,,False
+PT-1086,CLN-05,2024-06-06,26,Yes,,,22.00,{},2024-06-06,63.40,220.70,57.40,36.00,Samsung,SG-07,/scans/2024/06/STU-00086_01.png,False
+,CLN-01,2025-11-11,23,Yes,3057.00,Live Birth,22.14,{},2025-11-11,60.10,207.40,54.80,32.60,Philips,SG-14,/scans/2025/11/STU-00305_02.png,False
+PT-1273,CLN-07,2025-04-01,26,Yes,4043.00,Live Birth,19.00,{},2025-04-01,58.50,203.00,61.30,30.60,Canon Medical,SG-10,/scans/2025/04/STU-00273_02.png,True
+PT-1118,CLN-07,2025-12-30,29,Yes,2411.00,Live Birth,31.86,{},2025-12-30,76.00,270.10,79.50,49.00,GE Healthcare,SG-04,/scans/2025/12/STU-00118_01.png,False
+PT-1421,CLN-01,2025-05-26,42,,3259.00,Live Birth,31.57,"{'twin': False, 'presentation': 'cephalic'}",2025-05-26,75.90,267.00,79.60,44.60,Philips,SG-13,/scans/2025/05/STU-00421_02.png,False
+PT-1140,CLN-06,2024-04-14,37,Yes,3133.00,Stillbirth,26.29,{},2024-04-14,65.40,227.00,72.60,38.90,Philips,SG-14,/scans/2024/04/STU-00140_03.png,False
+PT-1207,CLN-06,2024-12-05,24,No,2339.00,Live Birth,15.43,"{'twin': False, 'presentation': 'breech'}",2024-12-05,50.80,175.70,40.70,27.10,GE Healthcare,SG-02,/scans/2024/12/STU-00207_03.png,True
+PT-1335,CLN-02,2024-04-14,29,No,2375.00,Stillbirth,26.00,"{'twin': False, 'presentation': 'transverse'}",2024-04-14,67.80,238.60,67.10,38.30,Canon Medical,SG-15,/scans/2024/04/STU-00335_01.png,False
+PT-1193,CLN-01,2025-06-03,36,Yes,2754.00,Live Birth,36.14,{},2025-06-03,78.70,272.90,85.70,55.30,GE Healthcare,SG-09,/scans/2025/06/STU-00193_02.png,False
+PT-1012,CLN-01,2025-04-14,32,No,3681.00,Live Birth,11.71,{},2025-04-14,44.00,157.20,45.60,20.90,GE Healthcare,SG-15,/scans/2025/04/STU-00012_03.png,True
+PT-1291,CLN-04,2024-12-18,26,Yes,2720.00,Live Birth,17.70,{},2024-12-18,53.10,189.40,55.80,28.40,GE Healthcare,SG-07,/scans/2024/12/STU-00291_02.png,True
+PT-1284,CLN-03,2024-07-24,38,No,3431.00,Stillbirth,24.86,{},2024-07-24,65.20,229.60,69.00,38.50,Samsung,SG-10,/scans/2024/07/STU-00284_03.png,False
+PT-1162,CLN-06,2024-01-02,23,Yes,,,34.86,{},2024-01-02,80.90,281.30,82.80,52.50,Canon Medical,SG-04,/scans/2024/01/STU-00162_02.png,False
+PT-1094,CLN-01,2025-03-27,35,Yes,3367.00,Live Birth,27.90,"{'twin': False, 'presentation': 'transverse'}",2025-03-27,68.40,239.70,73.00,43.60,Canon Medical,SG-03,/scans/2025/03/STU-00094_02.png,False
+PT-1261,CLN-01,2025-01-20,32,High,,,23.00,{},2025-01-20,61.70,216.20,65.40,31.80,GE Healthcare,SG-11,/scans/2025/01/STU-00261_02.png,False
+PT-1174,CLN-07,2025-06-20,26,Yes,,,29.71,"{'twin': False, 'presentation': 'breech'}",2025-06-20,82.30,294.80,75.50,45.80,Canon Medical,SG-02,/scans/2025/06/STU-00174_02.png,False
+PT-1332,CLN-04,2025-12-05,42,No,3741.00,Live Birth,14.14,{},2025-12-05,43.30,153.90,47.30,24.10,GE Healthcare,SG-01,/scans/2025/12/STU-00332_03.png,True
+PT-1042,CLN-06,2025-05-16,38,No,3578.00,Stillbirth,18.90,{},2025-05-16,53.60,184.40,53.20,29.90,GE Healthcare,SG-15,/scans/2025/05/STU-00042_03.png,False
+PT-1187,CLN-02,2024-09-26,32,Yes,,,20.43,{},2024-09-26,58.40,200.70,57.70,35.50,GE Healthcare,SG-02,/scans/2024/09/STU-00187_03.png,False
+PT-1205,CLN-02,2025-10-19,39,Low,2349.00,Live Birth,,{},2025-10-19,90.00,314.40,100.30,59.90,Canon Medical,SG-11,/scans/2025/10/STU-00205_01.png,False
+PT-1096,CLN-06,2024-10-07,31,Normal,2206.00,Live Birth,19.90,{},2024-10-07,56.90,198.10,60.60,30.40,Samsung,SG-14,/scans/2024/10/STU-00096_02.png,False
+PT-1107,CLN-01,2025-04-02,38,Normal,2938.00,Live Birth,30.43,{},2025-04-02,72.00,253.00,83.00,44.00,Samsung,SG-14,/scans/2025/04/STU-00107_03.png,False
+PT-1404,CLN-05,2024-09-15,23,,3510.00,Live Birth,16.00,{},2024-09-15,44.00,145.90,50.80,26.20,Canon Medical,SG-01,/scans/2024/09/STU-00404_02.png,True
+PT-1093,CLN-06,2024-01-28,28,Yes,4275.00,Live Birth,28.60,{},2024-01-28,69.70,243.10,75.70,43.10,Philips,SG-12,/scans/2024/01/STU-00093_01.png,False
+PT-1123,CLN-04,2025-10-28,38,No,3191.00,Live Birth,34.86,{},2025-10-28,87.70,313.20,84.30,51.40,Philips,SG-13,/scans/2025/10/STU-00123_02.png,False
+PT-1067,CLN-06,2024-11-06,19,Yes,3860.00,Live Birth,28.57,{},2024-11-06,67.60,237.40,80.40,41.20,GE Healthcare,SG-06,/scans/2024/11/STU-00067_03.png,False
+PT-1379,CLN-06,2024-12-13,24,High,3012.00,Stillbirth,25.29,{},2024-12-13,68.40,237.90,66.30,36.00,Philips,SG-02,/scans/2024/12/STU-00379_02.png,False
+PT-1024,CLN-07,2025-08-21,20,Yes,,,24.00,{},2025-08-21,69.20,245.70,66.50,36.10,Canon Medical,SG-13,/scans/2025/08/STU-00024_03.png,False
+PT-1062,CLN-06,2025-03-10,32,No,3375.00,Stillbirth,24.29,"{'twin': False, 'presentation': 'transverse'}",2025-03-10,63.90,227.60,67.90,36.70,GE Healthcare,SG-04,/scans/2025/03/STU-00062_01.png,False
+PT-1040,CLN-06,2025-05-11,25,Yes,3390.00,Live Birth,12.10,"{'twin': False, 'presentation': 'cephalic'}",2025-05-11,39.60,141.30,37.50,21.20,Philips,SG-12,/scans/2025/05/STU-00040_03.png,True
+PT-1312,CLN-01,2025-09-02,30,High,2990.00,Live Birth,,{},2025-09-02,83.60,294.30,82.10,48.00,Philips,SG-05,/scans/2025/09/STU-00312_03.png,False
+PT-1323,CLN-04,2024-06-03,25,,3108.00,Live Birth,31.00,"{'twin': False, 'presentation': 'cephalic'}",2024-06-03,77.60,259.80,82.70,45.70,Philips,SG-11,/scans/2024/06/STU-00323_02.png,False
+PT-1099,CLN-07,2024-10-23,37,Low,3429.00,Live Birth,8.86,{},2024-10-23,79.40,281.80,80.20,44.20,GE Healthcare,SG-11,/scans/2024/10/STU-00099_01.png,True
+PT-1208,CLN-05,2024-02-16,21,,3313.00,Live Birth,25.00,"{'twin': False, 'presentation': 'transverse'}",2024-02-16,63.30,217.50,64.90,35.10,Canon Medical,SG-03,/scans/2024/02/STU-00208_02.png,False
+PT-1315,CLN-04,2024-02-25,38,Normal,3255.00,Live Birth,16.00,"{'twin': False, 'presentation': 'cephalic'}",2024-02-25,48.90,176.10,45.20,24.60,GE Healthcare,SG-08,/scans/2024/02/STU-00315_01.png,True
+PT-1442,CLN-02,2024-10-02,39,Yes,2870.00,Stillbirth,24.29,{},2024-10-02,62.30,223.00,72.80,37.70,Philips,SG-03,/scans/2024/10/STU-00442_02.png,False
+PT-1257,CLN-02,2024-06-05,24,Yes,1908.00,Live Birth,24.86,{},2024-06-05,64.30,228.70,70.40,38.10,GE Healthcare,SG-09,/scans/2024/06/STU-00257_02.png,False
+PT-1128,CLN-04,2024-11-22,26,Low,3309.00,Stillbirth,21.86,"{'twin': False, 'presentation': 'cephalic'}",2024-11-22,56.30,189.90,64.10,36.70,Canon Medical,SG-11,/scans/2024/11/STU-00128_01.png,True
+PT-1083,CLN-03,2024-06-10,40,No,,,22.60,{},2024-06-10,60.10,210.20,58.20,33.10,Samsung,SG-15,/scans/2024/06/STU-00083_03.png,False
+PT-1412,CLN-07,2024-12-05,31,Yes,3440.00,Live Birth,18.14,{},2024-12-05,51.90,172.00,59.40,27.60,Samsung,SG-05,/scans/2024/12/STU-00412_01.png,True
+PT-1373,CLN-05,2024-09-16,38,,2935.00,Live Birth,20.57,{},2024-09-16,53.80,185.30,62.90,33.30,Canon Medical,SG-05,/scans/2024/09/STU-00373_02.png,False
+PT-1028,CLN-06,2024-07-22,33,High,2721.00,Stillbirth,29.80,{},2024-07-22,75.50,269.10,78.50,45.40,GE Healthcare,SG-14,/scans/2024/07/STU-00028_01.png,False
+PT-1090,CLN-06,2025-11-19,30,High,2902.00,Live Birth,39.00,{},2025-11-19,93.20,323.10,91.20,53.40,GE Healthcare,SG-09,/scans/2025/11/STU-00090_03.png,False
+PT-1348,CLN-02,2024-01-21,40,No,3522.00,Stillbirth,20.70,{},2024-01-21,59.40,209.70,58.50,33.30,Canon Medical,SG-06,/scans/2024/01/STU-00348_03.png,False
+PT-1074,CLN-03,2024-01-28,36,No,4120.00,Stillbirth,28.86,"{'twin': False, 'presentation': 'cephalic'}",2024-01-28,71.20,252.10,81.70,42.70,Philips,SG-15,/scans/2024/01/STU-00074_02.png,False
+PT-1070,CLN-06,2024-03-27,38,,3563.00,Stillbirth,25.00,{},2024-03-27,64.10,218.00,62.00,38.60,Samsung,SG-13,/scans/2024/03/STU-00070_01.png,False
+PT-1186,CLN-05,2024-09-15,30,High,2870.00,Stillbirth,24.60,{},2024-09-15,65.80,232.70,63.40,36.10,GE Healthcare,SG-08,/scans/2024/09/STU-00186_01.png,False
+PT-1092,CLN-03,2025-09-19,20,Yes,3133.00,Stillbirth,26.90,{},2025-09-19,67.20,232.80,74.50,42.20,Canon Medical,SG-12,/scans/2025/09/STU-00092_02.png,False
+PT-1341,CLN-04,2024-04-28,27,Yes,,,27.71,"{'twin': False, 'presentation': 'breech'}",2024-04-28,73.50,257.20,69.30,43.00,Canon Medical,SG-11,/scans/2024/04/STU-00341_02.png,False
+PT-1222,CLN-06,2025-08-12,21,No,3428.00,Live Birth,17.70,{},2025-08-12,52.00,174.80,49.60,22.20,GE Healthcare,SG-12,/scans/2025/08/STU-00222_02.png,True
+,CLN-01,2024-05-06,41,Low,,,12.00,{},2024-05-06,39.30,137.30,49.60,24.60,Samsung,SG-13,/scans/2024/05/STU-00338_01.png,True
+PT-1239,CLN-05,2024-10-05,31,Yes,2654.00,Stillbirth,22.00,"{'twin': False, 'presentation': 'transverse'}",2024-10-05,63.50,220.90,64.00,38.20,Samsung,SG-02,/scans/2024/10/STU-00239_03.png,False
+PT-1060,CLN-02,2025-03-15,25,,3178.00,Stillbirth,19.86,{},2025-03-15,56.80,195.50,58.90,33.90,Samsung,SG-03,/scans/2025/03/STU-00060_01.png,True
+PT-1346,CLN-04,2025-05-14,39,No,2415.00,Stillbirth,27.10,{},2025-05-14,69.10,235.70,67.40,39.80,Samsung,SG-10,/scans/2025/05/STU-00346_02.png,False
+PT-1202,CLN-07,2025-03-29,27,Yes,2992.00,Live Birth,20.00,"{'twin': False, 'presentation': 'cephalic'}",2025-03-29,52.80,185.50,58.10,27.80,Philips,SG-05,/scans/2025/03/STU-00202_02.png,False
+PT-1450,CLN-06,2025-07-29,24,High,,,32.57,"{'twin': False, 'presentation': 'transverse'}",2025-07-29,79.50,275.60,80.60,43.90,GE Healthcare,SG-07,/scans/2025/07/STU-00450_01.png,False
+PT-1321,CLN-06,2024-08-18,41,Yes,,,18.60,{},2024-08-18,51.50,188.60,49.40,28.70,Canon Medical,SG-09,/scans/2024/08/STU-00321_03.png,False
+PT-1158,CLN-03,2024-02-29,37,No,2514.00,Live Birth,27.86,{},2024-02-29,68.00,237.80,74.40,40.70,Philips,SG-14,/scans/2024/02/STU-00158_02.png,False
+PT-1234,CLN-05,2025-12-03,25,Normal,3307.00,Stillbirth,23.57,{},2025-12-03,58.30,206.80,69.00,34.60,Canon Medical,SG-12,/scans/2025/12/STU-00234_01.png,False
+PT-1234,CLN-05,2025-12-03,25,Normal,3307.00,Stillbirth,23.57,{},2025-12-03,60.90,209.90,69.50,33.60,Canon Medical,SG-10,/scans/2025/12/STU-00234_02.png,False
+PT-1198,CLN-07,2024-09-11,33,Yes,,,,{},2024-09-11,79.10,274.90,84.30,47.00,Samsung,SG-11,/scans/2024/09/STU-00198_03.png,False
+PT-1365,CLN-04,2024-05-25,31,High,3760.00,Live Birth,,{},2024-05-25,50.30,180.60,55.90,32.00,Samsung,SG-03,/scans/2024/05/STU-00365_02.png,False
+PT-1226,CLN-06,2025-05-21,37,High,,,26.60,"{'twin': False, 'presentation': 'transverse'}",2025-05-21,71.50,252.20,66.70,40.50,Philips,SG-01,/scans/2025/05/STU-00226_02.png,False
+PT-1402,CLN-06,2025-01-01,41,No,,,28.10,{},2025-01-01,69.40,248.80,76.40,40.40,GE Healthcare,SG-14,/scans/2025/01/STU-00402_03.png,False
+PT-1393,CLN-06,2025-03-29,38,Yes,3761.00,Stillbirth,33.00,{},2025-03-29,81.80,281.70,87.60,51.00,GE Healthcare,SG-01,/scans/2025/03/STU-00393_02.png,False
+PT-1089,CLN-07,2024-12-01,21,No,4008.00,Live Birth,23.57,"{'twin': False, 'presentation': 'transverse'}",2024-12-01,62.10,219.60,67.70,32.10,Samsung,SG-10,/scans/2024/12/STU-00089_01.png,False
+PT-1132,CLN-05,2024-02-24,26,Normal,3663.00,Stillbirth,32.10,{},2024-02-24,79.10,277.70,83.50,44.20,GE Healthcare,SG-04,/scans/2024/02/STU-00132_02.png,False
+PT-1125,CLN-06,2024-06-06,21,Yes,2841.00,Stillbirth,14.86,{},2024-06-06,43.90,157.90,42.50,29.60,GE Healthcare,SG-03,/scans/2024/06/STU-00125_03.png,True
+PT-1362,CLN-07,2024-09-29,27,Yes,,,20.71,{},2024-09-29,61.10,211.90,60.30,34.70,Philips,SG-04,/scans/2024/09/STU-00362_02.png,False
+PT-1015,CLN-07,2024-02-10,21,No,2967.00,Live Birth,32.86,{},2024-02-10,79.60,281.00,86.90,48.50,Philips,SG-15,/scans/2024/02/STU-00015_01.png,False
+PT-1355,CLN-07,2024-11-16,26,No,3166.00,Live Birth,29.86,{},2024-11-16,77.20,274.70,77.80,45.40,GE Healthcare,SG-02,/scans/2024/11/STU-00355_03.png,False
+PT-1209,CLN-07,2025-10-25,19,No,,,24.20,{},2025-10-25,61.30,212.50,66.60,33.80,Samsung,SG-12,/scans/2025/10/STU-00209_03.png,False
+PT-1124,CLN-01,2025-07-31,31,Yes,3563.00,Live Birth,23.14,{},2025-07-31,60.50,212.50,57.80,36.20,Canon Medical,SG-05,/scans/2025/07/STU-00124_02.png,False
+PT-1139,CLN-06,2025-12-17,22,No,3643.00,Stillbirth,28.14,{},2025-12-17,69.90,244.50,76.70,39.30,Canon Medical,SG-04,/scans/2025/12/STU-00139_01.png,False
+PT-1052,CLN-01,2024-11-07,26,Normal,4078.00,Stillbirth,31.71,{},2024-11-07,76.90,271.30,80.80,46.00,GE Healthcare,SG-05,/scans/2024/11/STU-00052_03.png,False
+PT-1010,CLN-05,2025-11-08,27,Yes,3790.00,Live Birth,26.86,{},2025-11-08,65.90,229.40,72.80,41.90,GE Healthcare,SG-11,/scans/2025/11/STU-00010_01.png,False
+PT-1364,CLN-05,2025-11-17,41,High,4773.00,Stillbirth,20.14,"{'twin': False, 'presentation': 'transverse'}",2025-11-17,51.80,190.30,56.00,31.00,Canon Medical,SG-06,/scans/2025/11/STU-00364_02.png,False
+PT-1237,CLN-03,2025-09-11,21,Low,3489.00,Live Birth,22.57,"{'twin': False, 'presentation': 'cephalic'}",2025-09-11,64.20,222.40,62.40,37.20,GE Healthcare,SG-02,/scans/2025/09/STU-00237_01.png,False
+PT-1001,CLN-06,2024-03-14,28,Normal,3138.00,Live Birth,27.00,"{'twin': False, 'presentation': 'cephalic'}",2024-03-14,70.00,250.50,68.00,39.90,Samsung,SG-15,/scans/2024/03/STU-00001_02.png,False
+PT-1313,CLN-01,2024-06-01,38,,3000.00,Live Birth,19.00,{},2024-06-01,55.90,194.50,57.70,29.00,Canon Medical,SG-15,/scans/2024/06/STU-00313_01.png,False
+PT-1106,CLN-07,2024-01-24,39,Normal,3628.00,Live Birth,21.14,"{'twin': False, 'presentation': 'transverse'}",2024-01-24,65.80,232.40,57.20,32.30,Canon Medical,SG-02,/scans/2024/01/STU-00106_01.png,False
+PT-1245,CLN-02,2025-10-06,20,Yes,3780.00,Stillbirth,27.70,{},2025-10-06,68.60,241.10,67.60,42.40,Philips,SG-13,/scans/2025/10/STU-00245_03.png,False
+PT-1432,CLN-01,2025-12-30,23,No,4185.00,Stillbirth,29.00,"{'twin': False, 'presentation': 'transverse'}",2025-12-30,74.00,255.70,79.00,45.40,Samsung,SG-01,/scans/2025/12/STU-00432_02.png,False
+PT-1435,CLN-01,2025-11-11,25,Normal,3405.00,Live Birth,20.20,"{'twin': False, 'presentation': 'cephalic'}",2025-11-11,57.40,194.60,57.80,30.70,Philips,SG-10,/scans/2025/11/STU-00435_01.png,False
+PT-1269,CLN-05,2025-10-18,41,Yes,3931.00,Stillbirth,24.70,{},2025-10-18,65.50,225.90,64.90,35.70,GE Healthcare,SG-15,/scans/2025/10/STU-00269_02.png,False
+PT-1381,CLN-02,2025-05-13,32,No,2104.00,Stillbirth,23.57,{},2025-05-13,62.90,218.60,65.80,36.70,Canon Medical,SG-13,/scans/2025/05/STU-00381_01.png,False
+PT-1071,CLN-02,2024-05-20,25,No,3894.00,Live Birth,30.43,{},2024-05-20,74.70,259.70,83.90,44.30,Philips,SG-07,/scans/2024/05/STU-00071_03.png,False
+PT-1429,CLN-01,2025-11-22,27,No,4039.00,Live Birth,21.86,"{'twin': False, 'presentation': 'breech'}",2025-11-22,62.70,219.10,56.10,31.50,Philips,SG-04,/scans/2025/11/STU-00429_02.png,False
+PT-1039,CLN-01,2024-11-18,39,Yes,4100.00,Live Birth,14.57,{},2024-11-18,43.50,150.40,44.00,25.20,GE Healthcare,SG-15,/scans/2024/11/STU-00039_02.png,True
+PT-1151,CLN-05,2025-02-26,35,No,3388.00,Stillbirth,,"{'twin': False, 'presentation': 'breech'}",2025-02-26,62.80,218.90,63.50,36.70,Samsung,SG-07,/scans/2025/02/STU-00151_02.png,False
+PT-1390,CLN-01,2025-12-12,26,Low,3601.00,Live Birth,18.43,{},2025-12-12,56.20,189.30,49.90,25.90,Samsung,SG-08,/scans/2025/12/STU-00390_02.png,False
+PT-1164,CLN-04,2024-12-25,23,,3534.00,Live Birth,31.30,"{'twin': False, 'presentation': 'breech'}",2024-12-25,77.10,271.70,78.20,46.60,Samsung,SG-02,/scans/2024/12/STU-00164_02.png,False
+PT-1168,CLN-02,2025-12-14,26,Yes,,,34.14,{},2025-12-14,85.70,302.70,88.40,51.30,Philips,SG-15,/scans/2025/12/STU-00168_02.png,False
+PT-1409,CLN-07,2024-07-17,40,Yes,3144.00,Live Birth,30.00,{},2024-07-17,75.00,262.80,69.10,43.50,Samsung,SG-03,/scans/2024/07/STU-00409_03.png,False
+PT-1231,CLN-02,2024-04-19,37,Yes,3000.00,Live Birth,,{},2024-04-19,37.40,135.00,37.60,16.80,Samsung,SG-15,/scans/2024/04/STU-00231_01.png,False
+PT-1252,CLN-02,2025-08-06,23,No,3449.00,Stillbirth,21.29,"{'twin': False, 'presentation': 'cephalic'}",2025-08-06,56.90,189.90,61.20,33.40,Canon Medical,SG-09,/scans/2025/08/STU-00252_02.png,False
+PT-1424,CLN-04,2024-06-11,25,,3073.00,Live Birth,24.90,"{'twin': False, 'presentation': 'breech'}",2024-06-11,64.30,222.60,74.30,36.80,Samsung,SG-10,/scans/2024/06/STU-00424_02.png,False
+,CLN-01,2024-06-03,40,Yes,3310.00,Live Birth,18.86,{},2024-06-03,56.10,197.90,59.60,30.80,GE Healthcare,SG-14,/scans/2024/06/STU-00243_01.png,False
+PT-1311,CLN-04,2024-06-10,28,No,3106.00,Stillbirth,20.57,"{'twin': False, 'presentation': 'breech'}",2024-06-10,60.40,206.70,51.70,34.30,Samsung,SG-03,/scans/2024/06/STU-00311_02.png,True
+PT-1324,CLN-03,2025-05-12,39,High,3025.00,Live Birth,23.00,{},2025-05-12,65.90,235.10,63.60,34.60,GE Healthcare,SG-03,/scans/2025/05/STU-00324_02.png,False
+PT-1161,CLN-01,2024-12-10,41,,3288.00,Stillbirth,29.57,"{'twin': False, 'presentation': 'transverse'}",2024-12-10,75.40,263.50,82.90,42.10,Philips,SG-05,/scans/2024/12/STU-00161_02.png,False
+PT-1363,CLN-02,2025-01-13,39,Low,3003.00,Live Birth,24.43,"{'twin': False, 'presentation': 'transverse'}",2025-01-13,63.70,231.30,65.30,36.00,GE Healthcare,SG-08,/scans/2025/01/STU-00363_02.png,False
+PT-1248,CLN-02,2025-08-03,21,Yes,1692.00,Live Birth,25.43,{},2025-08-03,70.40,241.40,65.60,39.40,Philips,SG-13,/scans/2025/08/STU-00248_03.png,False
+PT-1274,CLN-02,2025-07-14,27,Yes,,,29.00,"{'twin': False, 'presentation': 'cephalic'}",2025-07-14,78.40,267.10,77.60,40.60,Samsung,SG-07,/scans/2025/07/STU-00274_01.png,False
+PT-1268,CLN-02,2024-07-28,34,Yes,3174.00,Live Birth,,{},2024-07-28,54.20,186.50,55.30,29.20,Samsung,SG-10,/scans/2024/07/STU-00268_03.png,False
+PT-1443,CLN-02,2025-05-29,39,Yes,2606.00,Live Birth,18.71,{},2025-05-29,60.40,210.70,49.20,33.10,GE Healthcare,SG-05,/scans/2025/05/STU-00443_01.png,True
+PT-1233,CLN-05,2024-04-13,25,No,3365.00,Live Birth,25.86,{},2024-04-13,65.70,234.00,68.70,37.30,Samsung,SG-10,/scans/2024/04/STU-00233_02.png,False
+PT-1370,CLN-04,2024-10-18,20,Normal,2906.00,Stillbirth,28.29,{},2024-10-18,74.60,261.40,79.70,40.60,Canon Medical,SG-10,/scans/2024/10/STU-00370_02.png,False
+PT-1416,CLN-04,2024-10-01,18,No,,,21.00,"{'twin': False, 'presentation': 'cephalic'}",2024-10-01,63.40,223.50,55.60,33.40,Canon Medical,SG-06,/scans/2024/10/STU-00416_01.png,True
+PT-1250,CLN-02,2024-04-11,33,Yes,3283.00,Stillbirth,20.57,"{'twin': False, 'presentation': 'cephalic'}",2024-04-11,59.30,203.60,58.20,30.40,Canon Medical,SG-01,/scans/2024/04/STU-00250_02.png,False
+PT-1382,CLN-07,2024-04-14,19,No,2517.00,Live Birth,31.57,"{'twin': False, 'presentation': 'breech'}",2024-04-14,75.60,268.20,83.50,47.00,Samsung,SG-04,/scans/2024/04/STU-00382_01.png,False
+PT-1148,CLN-04,2024-08-17,25,No,2462.00,Live Birth,28.86,{},2024-08-17,73.40,257.90,76.90,44.40,GE Healthcare,SG-05,/scans/2024/08/STU-00148_02.png,False
+PT-1101,CLN-02,2025-04-02,27,Yes,3667.00,Stillbirth,35.00,{},2025-04-02,81.50,284.20,84.60,49.60,Samsung,SG-05,/scans/2025/04/STU-00101_01.png,False
+PT-1035,CLN-04,2024-11-08,18,No,2931.00,Live Birth,,{},2024-11-08,50.20,173.60,56.30,29.00,Samsung,SG-05,/scans/2024/11/STU-00035_01.png,False
+PT-1189,CLN-07,2024-02-16,26,Yes,3646.00,Live Birth,27.00,{},2024-02-16,69.50,240.20,71.40,40.80,Samsung,SG-13,/scans/2024/02/STU-00189_03.png,False
+PT-1176,CLN-01,2025-11-29,18,Yes,,,23.20,{},2025-11-29,63.00,217.80,65.00,34.60,Samsung,SG-08,/scans/2025/11/STU-00176_02.png,False
+PT-1054,CLN-03,2024-09-06,34,No,,,26.29,"{'twin': False, 'presentation': 'cephalic'}",2024-09-06,65.30,233.20,76.40,38.30,GE Healthcare,SG-09,/scans/2024/09/STU-00054_01.png,False
+,CLN-02,2025-02-20,38,No,3122.00,Stillbirth,23.80,{},2025-02-20,61.20,215.80,59.10,36.30,Philips,SG-15,/scans/2025/02/STU-00228_02.png,False
+PT-1420,CLN-06,2024-08-02,20,Yes,3344.00,Live Birth,30.14,{},2024-08-02,80.40,285.20,74.00,45.90,Samsung,SG-05,/scans/2024/08/STU-00420_03.png,False
+PT-1449,CLN-06,2024-09-20,40,No,3112.00,Live Birth,20.90,{},2024-09-20,62.50,214.70,57.60,33.50,Samsung,SG-12,/scans/2024/09/STU-00449_03.png,False
+PT-1155,CLN-03,2024-03-17,37,Yes,,,36.00,{},2024-03-17,82.80,296.10,90.50,50.80,GE Healthcare,SG-12,/scans/2024/03/STU-00155_03.png,False
+PT-1020,CLN-04,2025-03-28,41,Yes,3406.00,Stillbirth,19.50,"{'twin': False, 'presentation': 'cephalic'}",2025-03-28,55.40,192.20,53.30,30.40,Philips,SG-08,/scans/2025/03/STU-00020_01.png,True
+PT-1326,CLN-02,2025-06-30,30,Yes,3285.00,Stillbirth,20.29,{},2025-06-30,58.90,209.20,62.40,32.80,Canon Medical,SG-13,/scans/2025/06/STU-00326_03.png,False
+PT-1159,CLN-02,2025-08-29,20,Low,3233.00,Live Birth,26.14,"{'twin': False, 'presentation': 'breech'}",2025-08-29,66.30,235.90,68.40,39.90,GE Healthcare,SG-04,/scans/2025/08/STU-00159_01.png,False
+PT-1308,CLN-01,2024-12-11,29,,3673.00,Stillbirth,25.57,"{'twin': False, 'presentation': 'transverse'}",2024-12-11,67.70,238.90,61.50,36.90,Philips,SG-15,,False
+PT-1306,CLN-01,2025-08-03,22,Yes,2981.00,Stillbirth,40.00,{},2025-08-03,92.50,319.60,104.10,55.30,Philips,SG-07,/scans/2025/08/STU-00306_03.png,False
+PT-1276,CLN-05,2024-03-07,28,No,3652.00,Live Birth,28.60,{},2024-03-07,69.60,245.00,72.90,40.10,Canon Medical,SG-13,/scans/2024/03/STU-00276_03.png,False
+PT-1114,CLN-07,2025-10-07,35,Low,,,21.86,{},2025-10-07,59.00,205.50,64.90,30.10,GE Healthcare,SG-01,/scans/2025/10/STU-00114_03.png,False
+PT-1286,CLN-07,2025-11-17,20,Yes,,,16.00,{},2025-11-17,52.90,183.60,47.30,25.90,Canon Medical,SG-15,/scans/2025/11/STU-00286_01.png,True
+PT-1212,CLN-05,2025-08-03,3,No,3442.00,Live Birth,25.00,{},2025-08-03,62.20,218.40,61.80,37.30,Samsung,SG-03,/scans/2025/08/STU-00212_02.png,False
+PT-1109,CLN-04,2024-07-07,28,Yes,2886.00,Live Birth,30.00,"{'twin': False, 'presentation': 'cephalic'}",2024-07-07,71.30,251.60,75.20,43.90,Samsung,SG-14,/scans/2024/07/STU-00109_01.png,False
+PT-1387,CLN-03,2025-03-08,41,,2883.00,Live Birth,29.71,{},2025-03-08,76.30,274.30,74.70,42.70,Philips,SG-13,/scans/2025/03/STU-00387_02.png,False
+PT-1170,CLN-04,2024-03-21,39,Yes,3628.00,Live Birth,,"{'twin': False, 'presentation': 'transverse'}",2024-03-21,70.70,244.70,73.80,37.50,Samsung,SG-01,/scans/2024/03/STU-00170_02.png,False
+PT-1425,CLN-01,2024-10-21,28,High,3636.00,Live Birth,31.71,{},2024-10-21,78.00,274.20,87.40,43.40,GE Healthcare,SG-04,/scans/2024/10/STU-00425_03.png,False
+PT-1085,CLN-07,2024-05-07,35,No,3235.00,Live Birth,16.14,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,46.60,169.20,51.20,24.00,Samsung,SG-11,/scans/2024/05/STU-00085_03.png,True
+PT-1009,CLN-07,2024-01-16,32,Yes,3525.00,Live Birth,14.00,{},2024-01-16,41.20,138.70,48.80,22.60,Canon Medical,SG-12,/scans/2024/01/STU-00009_02.png,True
+PT-1033,CLN-01,2025-12-26,18,Yes,3482.00,Live Birth,,"{'twin': False, 'presentation': 'breech'}",2025-12-26,61.70,211.70,68.60,36.50,GE Healthcare,SG-02,/scans/2025/12/STU-00033_02.png,False
+PT-1100,CLN-02,2024-01-15,18,Yes,3637.00,Live Birth,26.40,"{'twin': False, 'presentation': 'cephalic'}",2024-01-15,69.70,242.50,68.70,39.20,Philips,SG-01,/scans/2024/01/STU-00100_02.png,False
+PT-1437,CLN-02,2025-04-27,39,Yes,,,27.86,{},2025-04-27,77.60,266.90,69.30,39.00,Philips,SG-05,/scans/2025/04/STU-00437_02.png,False
+PT-1369,CLN-06,2025-08-05,25,Yes,2952.00,Live Birth,23.86,{},2025-08-05,59.90,208.20,67.00,36.10,Canon Medical,SG-03,/scans/2025/08/STU-00369_01.png,False
+PT-1223,CLN-04,2025-01-05,23,No,2455.00,Stillbirth,25.80,{},2025-01-05,70.20,250.30,61.10,37.40,Canon Medical,SG-08,/scans/2025/01/STU-00223_02.png,False
+PT-1029,CLN-04,2025-01-05,39,No,2652.00,Stillbirth,25.00,{},2025-01-05,65.50,229.20,62.20,37.40,Samsung,SG-02,/scans/2025/01/STU-00029_01.png,False
+PT-1330,CLN-04,2024-05-22,23,No,3480.00,Live Birth,21.14,"{'twin': False, 'presentation': 'breech'}",2024-05-22,53.30,183.50,56.40,30.70,Philips,SG-15,/scans/2024/05/STU-00330_03.png,True
+PT-1056,CLN-05,2024-02-14,37,,3140.00,Live Birth,26.40,{},2024-02-14,73.30,260.80,63.30,38.40,GE Healthcare,SG-02,/scans/2024/02/STU-00056_02.png,False
+PT-1428,CLN-04,2024-05-23,34,Yes,,,17.14,"{'twin': False, 'presentation': 'transverse'}",2024-05-23,46.00,163.60,45.00,30.20,GE Healthcare,SG-03,/scans/2024/05/STU-00428_01.png,True
+PT-1350,CLN-05,2024-04-07,42,Normal,,,28.40,{},2024-04-07,74.10,253.90,77.30,43.30,Canon Medical,SG-07,/scans/2024/04/STU-00350_03.png,False
+PT-1049,CLN-03,2025-03-27,20,Low,3232.00,Stillbirth,28.14,{},2025-03-27,72.10,256.60,71.30,39.80,Philips,SG-05,/scans/2025/03/STU-00049_02.png,False
+PT-1371,CLN-01,2025-03-08,37,Yes,2973.00,Stillbirth,23.71,{},2025-03-08,62.40,219.80,62.80,34.50,Samsung,SG-13,/scans/2025/03/STU-00371_02.png,False
+PT-1410,CLN-05,2024-12-17,36,Yes,,,18.90,{},2024-12-17,52.60,188.20,60.50,29.80,Philips,SG-11,/scans/2024/12/STU-00410_01.png,True
+PT-1034,CLN-01,2025-08-13,26,High,,,28.29,{},2025-08-13,70.60,248.50,82.90,44.90,Philips,SG-05,/scans/2025/08/STU-00034_02.png,False
+PT-1036,CLN-04,2024-03-13,41,,3993.00,Live Birth,27.86,"{'twin': False, 'presentation': 'breech'}",2024-03-13,71.90,247.30,68.20,39.60,Philips,SG-10,/scans/2024/03/STU-00036_03.png,False
+PT-1278,CLN-07,2024-04-30,26,Yes,3276.00,Live Birth,23.60,{},2024-04-30,66.40,228.40,69.10,38.30,Samsung,SG-13,/scans/2024/04/STU-00278_03.png,False
+PT-1235,CLN-02,2024-09-17,22,Low,3765.00,Live Birth,21.43,{},2024-09-17,59.10,206.30,57.10,32.90,Philips,SG-11,/scans/2024/09/STU-00235_02.png,False
+PT-1441,CLN-06,2025-08-23,28,Yes,3622.00,Stillbirth,33.00,{},2025-08-23,79.40,275.80,86.20,49.00,GE Healthcare,SG-13,/scans/2025/08/STU-00441_03.png,False
+PT-1046,CLN-06,2024-07-03,33,No,2953.00,Stillbirth,23.00,{},2024-07-03,65.80,238.80,62.60,35.00,Canon Medical,SG-02,/scans/2024/07/STU-00046_03.png,False
+PT-1022,CLN-02,2025-04-20,41,Yes,3276.00,Stillbirth,19.40,{},2025-04-20,57.30,196.90,61.40,27.40,Philips,SG-04,/scans/2025/04/STU-00022_03.png,True
+PT-1249,CLN-03,2024-03-05,39,Yes,2806.00,Live Birth,26.43,{},2024-03-05,62.90,225.20,68.20,44.40,GE Healthcare,SG-04,/scans/2024/03/STU-00249_01.png,False
+PT-1200,CLN-07,2025-03-08,27,,,,25.00,{},2025-03-08,62.20,217.10,70.70,38.50,Philips,SG-04,/scans/2025/03/STU-00200_03.png,False
+PT-1138,CLN-04,2024-01-17,130,No,2747.00,Live Birth,23.14,{},2024-01-17,58.60,197.40,58.90,33.00,Samsung,SG-07,/scans/2024/01/STU-00138_03.png,False
+PT-1025,CLN-02,2025-05-14,37,,2650.00,Live Birth,27.86,{},2025-05-14,69.80,246.80,78.60,41.40,GE Healthcare,SG-03,/scans/2025/05/STU-00025_01.png,False
+PT-1185,CLN-01,2025-08-26,19,Normal,2505.00,Live Birth,22.71,{},2025-08-26,62.40,209.90,63.80,32.40,GE Healthcare,SG-08,/scans/2025/08/STU-00185_03.png,False
+PT-1206,CLN-05,2024-03-25,42,Yes,2584.00,Live Birth,,"{'twin': False, 'presentation': 'breech'}",2024-03-25,58.20,203.70,60.10,30.40,Canon Medical,SG-03,/scans/2024/03/STU-00206_01.png,False
+PT-1135,CLN-03,2025-06-29,40,High,3850.00,Stillbirth,31.71,{},2025-06-29,71.30,250.30,87.10,48.70,GE Healthcare,SG-14,/scans/2025/06/STU-00135_03.png,False
+PT-1117,CLN-05,2024-02-13,40,High,,,27.70,{},2024-02-13,64.90,234.20,68.20,39.40,GE Healthcare,SG-04,,False
+PT-1213,CLN-01,2024-10-14,33,,,,18.60,{},2024-10-14,53.40,188.40,50.40,28.60,Canon Medical,SG-09,/scans/2024/10/STU-00213_01.png,False
+PT-1406,CLN-06,2025-10-02,41,,2978.00,Live Birth,9.43,{},2025-10-02,41.30,139.50,38.00,16.70,Philips,SG-13,/scans/2025/10/STU-00406_03.png,True
+PT-1411,CLN-06,2025-04-23,33,Yes,3561.00,Live Birth,22.10,{},2025-04-23,58.60,211.50,57.00,34.40,Canon Medical,SG-12,/scans/2025/04/STU-00411_01.png,False
+PT-1299,CLN-02,2025-04-20,27,No,,,15.43,"{'twin': False, 'presentation': 'breech'}",2025-04-20,48.90,170.40,44.20,24.60,Canon Medical,SG-08,/scans/2025/04/STU-00299_02.png,True
+PT-1232,CLN-04,2024-08-15,35,No,,,22.80,{},2024-08-15,59.90,218.30,60.50,36.10,Canon Medical,SG-11,,False
+PT-1218,CLN-01,2025-05-08,23,Normal,,,8.90,"{'twin': False, 'presentation': 'transverse'}",2025-05-08,36.10,124.60,38.40,17.70,GE Healthcare,SG-15,/scans/2025/05/STU-00218_01.png,True
+PT-1057,CLN-05,2025-10-10,21,High,2662.00,Stillbirth,31.14,{},2025-10-10,81.60,287.20,80.90,45.70,Philips,SG-07,/scans/2025/10/STU-00057_02.png,False
+PT-1354,CLN-01,2024-11-17,28,Low,3227.00,Stillbirth,29.00,{},2024-11-17,70.50,241.70,75.80,44.20,GE Healthcare,SG-04,/scans/2024/11/STU-00354_02.png,False
+PT-1329,CLN-03,2024-01-13,20,No,,,,{},2024-01-13,60.60,219.60,55.60,32.60,Samsung,SG-07,/scans/2024/01/STU-00329_03.png,False
+PT-1182,CLN-04,2024-05-26,22,,3518.00,Live Birth,31.29,"{'twin': False, 'presentation': 'cephalic'}",2024-05-26,79.30,281.90,80.10,48.90,GE Healthcare,SG-07,/scans/2024/05/STU-00182_03.png,False
+PT-1098,CLN-04,2025-05-03,32,Yes,3573.00,Stillbirth,30.00,"{'twin': False, 'presentation': 'cephalic'}",2025-05-03,67.40,236.80,81.10,41.00,Philips,SG-03,/scans/2025/05/STU-00098_02.png,False
+,CLN-06,2024-12-07,29,Yes,,,23.30,{},2024-12-07,58.60,201.70,64.50,35.50,Philips,SG-15,/scans/2024/12/STU-00279_01.png,False
+PT-1119,CLN-03,2025-09-11,39,Yes,3413.00,Live Birth,21.86,{},2025-09-11,58.20,204.70,61.90,33.40,Canon Medical,SG-04,/scans/2025/09/STU-00119_03.png,False
+PT-1392,CLN-07,2025-01-21,40,No,3396.00,Live Birth,19.10,{},2025-01-21,54.10,190.10,55.90,28.20,Canon Medical,SG-06,/scans/2025/01/STU-00392_01.png,True
+PT-1171,CLN-05,2025-08-24,30,Yes,2982.00,Live Birth,20.14,{},2025-08-24,55.60,198.80,59.20,27.10,Samsung,SG-01,/scans/2025/08/STU-00171_03.png,False
+PT-1171,CLN-05,2025-08-24,30,Yes,2982.00,Live Birth,20.14,{},2025-08-24,51.50,184.50,63.90,30.70,Samsung,SG-08,/scans/2025/08/STU-00171_02.png,False
+PT-1401,CLN-05,2024-02-01,40,Normal,3384.00,Stillbirth,31.57,{},2024-02-01,78.20,268.10,82.20,48.90,Canon Medical,SG-13,/scans/2024/02/STU-00401_01.png,False
+PT-1055,CLN-02,2024-04-22,34,No,3320.00,Live Birth,21.57,"{'twin': False, 'presentation': 'transverse'}",2024-04-22,57.90,215.70,54.20,31.40,Samsung,SG-09,/scans/2024/04/STU-00055_03.png,False
+PT-1199,CLN-02,2025-10-01,24,,3791.00,Stillbirth,24.00,{},2025-10-01,61.20,216.40,73.80,37.30,Canon Medical,SG-09,/scans/2025/10/STU-00199_03.png,False
+PT-1183,CLN-04,2025-01-27,37,Low,3168.00,Stillbirth,37.86,{},2025-01-27,87.90,310.60,94.60,55.60,Samsung,SG-09,/scans/2025/01/STU-00183_01.png,False
+PT-1104,CLN-01,2025-07-26,25,Yes,3296.00,Live Birth,28.57,{},2025-07-26,78.80,276.30,75.50,43.60,GE Healthcare,SG-03,/scans/2025/07/STU-00104_01.png,False
+PT-1221,CLN-06,2024-05-13,31,,3329.00,Live Birth,28.86,{},2024-05-13,71.70,253.00,79.70,42.40,Canon Medical,SG-15,/scans/2024/05/STU-00221_03.png,False
+PT-1131,CLN-02,2024-11-08,25,Yes,,,24.71,{},2024-11-08,68.30,241.80,70.20,39.80,Philips,SG-06,/scans/2024/11/STU-00131_02.png,False
+PT-1325,CLN-02,2025-12-29,41,,2961.00,Live Birth,30.86,"{'twin': False, 'presentation': 'breech'}",2025-12-29,76.30,274.00,79.40,44.50,GE Healthcare,SG-08,/scans/2025/12/STU-00325_02.png,False
+PT-1061,CLN-04,2024-03-12,34,No,3381.00,Live Birth,23.29,{},2024-03-12,62.10,214.00,69.40,34.70,Philips,SG-02,/scans/2024/03/STU-00061_03.png,False
+PT-1095,CLN-05,2024-12-16,25,High,3439.00,Stillbirth,25.00,{},2024-12-16,68.00,240.10,70.50,37.00,Canon Medical,SG-15,/scans/2024/12/STU-00095_02.png,False
+PT-1149,CLN-05,2025-04-12,33,Yes,,,26.50,{},2025-04-12,70.20,247.70,74.90,41.80,Philips,SG-01,/scans/2025/04/STU-00149_01.png,False
+PT-1203,CLN-02,2024-06-13,21,Yes,,,26.29,{},2024-06-13,69.70,241.70,77.50,37.50,Samsung,SG-02,/scans/2024/06/STU-00203_03.png,False
+PT-1153,CLN-02,2025-12-03,32,Low,,,31.10,"{'twin': False, 'presentation': 'breech'}",2025-12-03,75.30,264.30,81.90,45.10,Samsung,SG-07,/scans/2025/12/STU-00153_01.png,False
+PT-1011,CLN-04,2024-05-02,40,No,3116.00,Live Birth,21.10,"{'twin': False, 'presentation': 'transverse'}",2024-05-02,61.60,220.50,53.00,33.70,Philips,SG-13,/scans/2024/05/STU-00011_02.png,True
+PT-1097,CLN-05,2025-12-13,31,Yes,3313.00,Live Birth,31.86,"{'twin': False, 'presentation': 'breech'}",2025-12-13,79.70,269.60,87.80,42.60,Philips,SG-03,/scans/2025/12/STU-00097_03.png,False
+PT-1211,CLN-01,2024-07-21,19,,,,28.14,"{'twin': False, 'presentation': 'cephalic'}",2024-07-21,76.60,260.30,71.70,40.00,Canon Medical,SG-12,/scans/2024/07/STU-00211_03.png,False
+PT-1241,CLN-04,2025-07-28,30,Normal,,,29.43,{},2025-07-28,72.80,254.50,80.20,44.50,Samsung,SG-13,/scans/2025/07/STU-00241_03.png,False
+PT-1343,CLN-04,2025-05-26,31,,3071.00,Live Birth,22.70,{},2025-05-26,61.80,207.60,68.00,32.80,GE Healthcare,SG-04,/scans/2025/05/STU-00343_02.png,False
+PT-1037,CLN-04,2024-05-07,25,No,2668.00,Live Birth,17.86,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,55.30,197.80,46.90,26.30,GE Healthcare,SG-13,/scans/2024/05/STU-00037_03.png,True
+PT-1431,CLN-04,2025-03-14,28,Normal,2790.00,Live Birth,27.86,{},2025-03-14,74.80,263.80,77.70,40.00,Philips,SG-08,/scans/2025/03/STU-00431_02.png,False
+PT-1021,CLN-07,2024-03-15,36,Normal,3083.00,Live Birth,26.90,"{'twin': False, 'presentation': 'cephalic'}",2024-03-15,69.40,250.80,79.40,36.10,Canon Medical,SG-14,/scans/2024/03/STU-00021_03.png,False
+PT-1430,CLN-04,2024-01-29,25,No,2635.00,Stillbirth,29.57,{},2024-01-29,74.30,264.20,78.30,44.30,Samsung,SG-04,/scans/2024/01/STU-00430_03.png,False
+PT-1076,CLN-06,2024-05-27,19,Normal,,,,"{'twin': False, 'presentation': 'transverse'}",2024-05-27,63.20,225.70,61.30,37.00,GE Healthcare,SG-07,/scans/2024/05/STU-00076_02.png,False
+PT-1201,CLN-01,2025-01-02,32,No,3255.00,Stillbirth,10.00,{},2025-01-02,40.20,140.90,36.80,17.00,Samsung,SG-05,,True
+PT-1078,CLN-06,2025-04-13,42,Low,3172.00,Stillbirth,18.57,"{'twin': False, 'presentation': 'cephalic'}",2025-04-13,56.20,192.80,55.90,28.00,Samsung,SG-02,/scans/2025/04/STU-00078_03.png,False
+PT-1264,CLN-02,2024-03-30,27,,,,20.70,"{'twin': False, 'presentation': 'cephalic'}",2024-03-30,58.10,201.00,60.00,32.00,Samsung,SG-11,/scans/2024/03/STU-00264_03.png,False
+PT-1444,CLN-01,2025-08-22,130,Yes,2759.00,Live Birth,21.14,{},2025-08-22,67.30,231.10,58.30,29.30,Canon Medical,SG-06,/scans/2025/08/STU-00444_02.png,False
+PT-1150,CLN-03,2025-10-13,130,High,,,,{},2025-10-13,80.10,284.50,82.50,47.40,Philips,SG-04,/scans/2025/10/STU-00150_01.png,False
+PT-1395,CLN-07,2025-06-24,39,Yes,3325.00,Live Birth,22.71,"{'twin': False, 'presentation': 'breech'}",2025-06-24,56.50,203.50,63.20,33.50,Samsung,SG-05,/scans/2025/06/STU-00395_01.png,False
+PT-1003,CLN-06,2024-06-12,34,Yes,3628.00,Live Birth,8.29,{},2024-06-12,27.60,99.00,31.40,15.50,Samsung,SG-08,/scans/2024/06/STU-00003_02.png,True
+PT-1263,CLN-03,2024-12-07,36,Low,3236.00,Stillbirth,17.57,{},2024-12-07,52.70,181.20,50.70,27.00,GE Healthcare,SG-15,/scans/2024/12/STU-00263_01.png,True
+,CLN-01,2024-10-18,21,High,2603.00,Stillbirth,,{},2024-10-18,83.10,294.30,92.20,51.30,Philips,SG-03,/scans/2024/10/STU-00254_01.png,False
+PT-1260,CLN-02,2025-09-27,37,No,3194.00,Stillbirth,20.00,{},2025-09-27,60.60,220.20,53.40,29.80,Canon Medical,SG-12,/scans/2025/09/STU-00260_03.png,False
+PT-1334,CLN-01,2025-09-05,37,,2712.00,Live Birth,18.00,"{'twin': False, 'presentation': 'transverse'}",2025-09-05,49.70,169.90,53.90,29.10,Philips,SG-07,/scans/2025/09/STU-00334_02.png,False
+PT-1322,CLN-04,2025-09-27,34,No,,,28.00,{},2025-09-27,74.00,257.70,75.50,44.40,Samsung,SG-02,/scans/2025/09/STU-00322_01.png,False
+PT-1152,CLN-06,2024-11-30,34,Yes,,,15.14,{},2024-11-30,44.20,155.30,45.80,25.00,Philips,SG-14,/scans/2024/11/STU-00152_02.png,True
+PT-1407,CLN-04,2025-08-15,22,No,3590.00,Live Birth,22.00,"{'twin': False, 'presentation': 'transverse'}",2025-08-15,63.00,219.70,66.90,33.80,GE Healthcare,SG-07,/scans/2025/08/STU-00407_02.png,False
+PT-1191,CLN-07,2024-05-13,21,No,3671.00,Stillbirth,28.00,{},2024-05-13,72.50,256.60,76.80,44.20,Samsung,SG-10,/scans/2024/05/STU-00191_03.png,False
+PT-1075,CLN-03,2024-08-08,36,No,2579.00,Live Birth,33.86,"{'twin': False, 'presentation': 'transverse'}",2024-08-08,83.70,295.50,90.80,48.70,Canon Medical,SG-09,,False
+PT-1349,CLN-07,2025-11-14,19,Yes,3083.00,Stillbirth,27.57,{},2025-11-14,65.80,225.50,67.80,39.20,Canon Medical,SG-02,/scans/2025/11/STU-00349_03.png,False
+PT-1244,CLN-04,2024-01-13,33,Yes,,,23.14,{},2024-01-13,58.10,205.70,66.80,34.40,Philips,SG-05,/scans/2024/01/STU-00244_02.png,False
+PT-1436,CLN-07,2024-07-28,41,No,,,28.14,{},2024-07-28,69.70,246.60,72.80,40.60,Philips,SG-06,/scans/2024/07/STU-00436_02.png,False
+PT-1088,CLN-07,2024-12-19,41,Low,,,21.71,"{'twin': False, 'presentation': 'breech'}",2024-12-19,57.80,192.30,63.30,34.00,Samsung,SG-14,/scans/2024/12/STU-00088_03.png,False
+PT-1240,CLN-03,2025-02-26,38,Yes,2618.00,Stillbirth,28.14,{},2025-02-26,71.30,249.00,72.60,39.90,Samsung,SG-09,/scans/2025/02/STU-00240_01.png,False
+PT-1144,CLN-06,2025-02-15,26,High,,,14.90,{},2025-02-15,40.10,136.80,45.60,20.80,Samsung,SG-14,/scans/2025/02/STU-00144_02.png,True
+PT-1375,CLN-03,2025-09-25,32,,2931.00,Live Birth,19.10,"{'twin': False, 'presentation': 'cephalic'}",2025-09-25,58.60,212.10,59.00,30.00,GE Healthcare,SG-11,/scans/2025/09/STU-00375_02.png,False
+PT-1267,CLN-06,2024-01-27,24,Yes,3704.00,Live Birth,23.30,"{'twin': False, 'presentation': 'cephalic'}",2024-01-27,59.80,209.60,69.50,35.40,Canon Medical,SG-04,/scans/2024/01/STU-00267_02.png,False
+PT-1289,CLN-01,2025-12-29,37,No,,,37.20,"{'twin': False, 'presentation': 'breech'}",2025-12-29,88.60,311.50,90.50,51.50,GE Healthcare,SG-11,/scans/2025/12/STU-00289_02.png,False
+PT-1137,CLN-06,2024-04-05,38,No,4369.00,Live Birth,32.50,"{'twin': False, 'presentation': 'breech'}",2024-04-05,76.50,274.70,83.90,47.20,Philips,SG-11,/scans/2024/04/STU-00137_01.png,False
+PT-1137,CLN-06,2024-04-05,38,No,4369.00,Live Birth,32.50,"{'twin': False, 'presentation': 'breech'}",2024-04-05,76.50,265.00,77.20,46.70,Philips,SG-13,/scans/2024/04/STU-00137_02.png,False
+PT-1167,CLN-01,2025-04-29,24,,3074.00,Live Birth,18.00,"{'twin': False, 'presentation': 'breech'}",2025-04-29,54.30,186.10,54.20,28.70,Canon Medical,SG-05,/scans/2025/04/STU-00167_02.png,False
+PT-1084,CLN-03,2025-02-11,34,Yes,,,19.40,{},2025-02-11,53.90,187.30,47.30,32.90,Philips,SG-15,/scans/2025/02/STU-00084_01.png,False
+PT-1426,CLN-02,2024-10-07,26,No,2939.00,Live Birth,24.60,{},2024-10-07,68.50,241.40,69.70,38.20,Canon Medical,SG-09,/scans/2024/10/STU-00426_01.png,False
+PT-1156,CLN-01,2025-01-26,31,High,3505.00,Stillbirth,35.29,{},2025-01-26,83.40,297.10,89.60,52.60,Canon Medical,SG-03,/scans/2025/01/STU-00156_01.png,False
+PT-1357,CLN-06,2025-01-06,35,Yes,2922.00,Live Birth,29.00,{},2025-01-06,68.30,239.80,85.10,39.60,Philips,SG-13,/scans/2025/01/STU-00357_03.png,False
+PT-1127,CLN-02,2024-12-19,37,No,,,24.86,"{'twin': False, 'presentation': 'cephalic'}",2024-12-19,64.80,224.20,60.50,39.30,Philips,SG-08,/scans/2024/12/STU-00127_02.png,False
+PT-1196,CLN-07,2025-02-06,28,Normal,,,22.57,{},2025-02-06,61.70,211.10,60.30,31.50,Canon Medical,SG-09,/scans/2025/02/STU-00196_03.png,False
+PT-1266,CLN-07,2024-11-22,38,,1885.00,Live Birth,17.57,{},2024-11-22,52.90,181.60,51.20,27.60,Samsung,SG-10,/scans/2024/11/STU-00266_03.png,True
+PT-1427,CLN-01,2024-03-15,22,Normal,3226.00,Stillbirth,17.10,{},2024-03-15,52.80,181.10,57.20,25.00,Canon Medical,SG-11,/scans/2024/03/STU-00427_01.png,True
+PT-1105,CLN-07,2025-10-18,25,Normal,3301.00,Live Birth,26.86,"{'twin': False, 'presentation': 'transverse'}",2025-10-18,72.00,254.70,69.00,39.60,Samsung,SG-07,/scans/2025/10/STU-00105_01.png,False
+PT-1105,CLN-07,2025-10-18,25,Normal,3301.00,Live Birth,26.86,"{'twin': False, 'presentation': 'transverse'}",2025-10-18,67.40,234.00,69.90,39.10,Samsung,SG-04,/scans/2025/10/STU-00105_03.png,False
+PT-1154,CLN-05,2025-07-17,34,Yes,,,21.57,{},2025-07-17,61.10,217.80,57.60,33.00,Samsung,SG-02,/scans/2025/07/STU-00154_03.png,False
+PT-1283,CLN-01,2025-04-15,18,Yes,2971.00,Live Birth,18.00,{},2025-04-15,54.70,197.00,56.90,24.50,Samsung,SG-11,/scans/2025/04/STU-00283_03.png,False
+PT-1227,CLN-01,2024-10-09,22,No,,,28.43,{},2024-10-09,74.70,260.20,78.20,43.40,Samsung,SG-10,/scans/2024/10/STU-00227_02.png,False
+PT-1227,CLN-01,2024-10-09,22,No,,,28.43,{},2024-10-09,70.70,251.40,72.60,39.60,Samsung,SG-04,/scans/2024/10/STU-00227_02.png,False
+PT-1368,CLN-03,2024-01-27,24,No,3115.00,Stillbirth,29.71,"{'twin': False, 'presentation': 'breech'}",2024-01-27,76.20,266.20,83.40,40.70,GE Healthcare,SG-08,/scans/2024/01/STU-00368_01.png,False
+PT-1026,CLN-04,2024-12-01,35,Normal,3593.00,Stillbirth,31.00,"{'twin': False, 'presentation': 'breech'}",2024-12-01,78.20,268.80,81.00,47.90,GE Healthcare,SG-01,/scans/2024/12/STU-00026_01.png,False
+PT-1197,CLN-04,2024-01-05,31,Yes,2438.00,Stillbirth,23.00,"{'twin': False, 'presentation': 'transverse'}",2024-01-05,61.80,212.30,59.70,35.80,Samsung,SG-10,/scans/2024/01/STU-00197_02.png,False
+PT-1298,CLN-01,2024-12-17,30,Yes,3722.00,Stillbirth,20.00,{},2024-12-17,56.40,195.50,60.10,26.20,Samsung,SG-14,/scans/2024/12/STU-00298_03.png,False
+PT-1110,CLN-05,2024-07-14,18,No,,,24.00,"{'twin': False, 'presentation': 'transverse'}",2024-07-14,63.70,219.50,59.00,38.90,Philips,SG-01,/scans/2024/07/STU-00110_02.png,False
+PT-1337,CLN-04,2025-12-08,18,Normal,,,22.14,"{'twin': False, 'presentation': 'transverse'}",2025-12-08,60.50,207.50,62.50,36.00,GE Healthcare,SG-11,/scans/2025/12/STU-00337_01.png,False
+PT-1027,CLN-02,2024-05-09,33,High,3283.00,Stillbirth,14.00,"{'twin': False, 'presentation': 'cephalic'}",2024-05-09,46.10,163.40,44.70,24.10,GE Healthcare,SG-07,/scans/2024/05/STU-00027_03.png,True
+PT-1077,CLN-03,2024-01-17,42,No,4254.00,Live Birth,23.57,"{'twin': False, 'presentation': 'breech'}",2024-01-17,59.00,212.90,61.10,36.70,Canon Medical,SG-13,/scans/2024/01/STU-00077_02.png,False
+PT-1044,CLN-03,2024-12-12,38,,3770.00,Stillbirth,29.71,"{'twin': False, 'presentation': 'breech'}",2024-12-12,74.30,269.00,74.20,47.50,GE Healthcare,SG-05,/scans/2024/12/STU-00044_03.png,False
+PT-1281,CLN-06,2025-07-01,28,High,3474.00,Live Birth,19.29,{},2025-07-01,58.40,210.50,59.50,29.20,Samsung,SG-02,/scans/2025/07/STU-00281_03.png,False
+PT-1388,CLN-05,2025-11-19,32,No,3274.00,Live Birth,23.00,"{'twin': False, 'presentation': 'breech'}",2025-11-19,61.30,217.40,66.70,35.40,GE Healthcare,SG-08,/scans/2025/11/STU-00388_01.png,False
+PT-1439,CLN-01,2024-05-07,36,High,2513.00,Stillbirth,13.57,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,44.70,156.50,41.90,25.70,Canon Medical,SG-08,/scans/2024/05/STU-00439_03.png,True
+PT-1439,CLN-01,2024-05-07,36,High,2513.00,Stillbirth,13.57,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,41.80,152.40,45.30,19.80,Canon Medical,SG-06,/scans/2024/05/STU-00439_01.png,True
+PT-1031,CLN-06,2025-02-20,29,Yes,4050.00,Live Birth,28.90,{},2025-02-20,78.80,276.40,77.80,39.60,Canon Medical,SG-12,/scans/2025/02/STU-00031_03.png,False
+PT-1122,CLN-02,2024-03-05,38,Low,3443.00,Stillbirth,29.71,"{'twin': False, 'presentation': 'breech'}",2024-03-05,73.40,262.30,76.80,42.30,Samsung,SG-06,/scans/2024/03/STU-00122_02.png,False
+PT-1116,CLN-06,2024-08-19,41,,3520.00,Stillbirth,22.57,"{'twin': False, 'presentation': 'transverse'}",2024-08-19,62.00,215.60,67.10,32.20,Canon Medical,SG-14,/scans/2024/08/STU-00116_02.png,False
+PT-1265,CLN-05,2025-12-01,28,No,2572.00,Live Birth,21.00,"{'twin': False, 'presentation': 'transverse'}",2025-12-01,58.30,202.60,55.80,32.50,GE Healthcare,SG-03,/scans/2025/12/STU-00265_02.png,False
+PT-1210,CLN-04,2025-10-23,25,High,,,28.86,{},2025-10-23,73.40,265.40,71.00,40.10,Canon Medical,SG-11,/scans/2025/10/STU-00210_03.png,False
+PT-1317,CLN-02,2024-09-10,34,Yes,3454.00,Live Birth,20.00,{},2024-09-10,54.90,196.40,63.20,30.90,Canon Medical,SG-08,/scans/2024/09/STU-00317_03.png,False
+PT-1385,CLN-05,2024-10-29,40,Low,3750.00,Stillbirth,21.14,{},2024-10-29,58.90,204.70,60.10,29.00,Canon Medical,SG-13,/scans/2024/10/STU-00385_02.png,False
+PT-1002,CLN-06,2024-11-18,25,Yes,2978.00,Live Birth,11.00,{},2024-11-18,39.70,136.80,37.70,18.60,Philips,SG-14,/scans/2024/11/STU-00002_01.png,True
+PT-1314,CLN-02,2024-01-30,34,Yes,3366.00,Live Birth,31.00,"{'twin': False, 'presentation': 'cephalic'}",2024-01-30,76.40,264.30,80.00,46.10,Canon Medical,SG-02,/scans/2024/01/STU-00314_02.png,False
+PT-1318,CLN-01,2025-07-25,25,Low,3071.00,Live Birth,34.29,{},2025-07-25,81.60,283.30,80.90,50.10,GE Healthcare,SG-14,/scans/2025/07/STU-00318_02.png,False
+PT-1320,CLN-06,2025-01-07,29,Low,3494.00,Stillbirth,24.14,"{'twin': False, 'presentation': 'cephalic'}",2025-01-07,66.80,233.60,58.50,38.90,Canon Medical,SG-12,/scans/2025/01/STU-00320_03.png,False
+PT-1008,CLN-06,2025-10-31,42,No,,,13.00,"{'twin': False, 'presentation': 'breech'}",2025-10-31,44.20,161.30,44.10,22.10,GE Healthcare,SG-11,/scans/2025/10/STU-00008_03.png,True
+PT-1445,CLN-03,2024-11-18,21,Yes,3277.00,Live Birth,27.20,{},2024-11-18,68.10,239.10,68.80,39.60,Philips,SG-09,/scans/2024/11/STU-00445_03.png,False
+PT-1087,CLN-01,2025-05-24,42,No,3190.00,Live Birth,11.50,{},2025-05-24,39.60,137.60,37.30,18.70,Samsung,SG-12,/scans/2025/05/STU-00087_01.png,True
+PT-1353,CLN-07,2024-11-13,29,Yes,,,20.29,{},2024-11-13,59.00,207.50,55.80,33.10,Philips,SG-01,/scans/2024/11/STU-00353_03.png,False
+PT-1242,CLN-02,2024-03-11,41,High,2529.00,Live Birth,24.20,{},2024-03-11,60.60,205.00,69.00,38.20,Samsung,SG-12,/scans/2024/03/STU-00242_01.png,False
+PT-1216,CLN-03,2024-04-15,26,High,2374.00,Live Birth,17.00,"{'twin': False, 'presentation': 'transverse'}",2024-04-15,52.10,177.90,42.10,27.90,Samsung,SG-06,/scans/2024/04/STU-00216_01.png,True
+PT-1069,CLN-01,2025-10-08,33,High,2930.00,Stillbirth,14.43,{},2025-10-08,46.60,161.20,51.80,24.20,Samsung,SG-07,/scans/2025/10/STU-00069_03.png,True
+PT-1399,CLN-01,2024-06-14,36,No,3987.00,Live Birth,21.00,"{'twin': False, 'presentation': 'transverse'}",2024-06-14,61.90,211.50,61.90,31.30,Samsung,SG-12,/scans/2024/06/STU-00399_02.png,False
+PT-1157,CLN-06,2025-06-22,32,Normal,3705.00,Live Birth,21.00,{},2025-06-22,61.70,215.10,54.50,32.10,GE Healthcare,SG-15,/scans/2025/06/STU-00157_03.png,False
+PT-1253,CLN-04,2024-12-26,18,Normal,3163.00,Stillbirth,,{},2024-12-26,56.50,203.80,60.60,29.60,Samsung,SG-07,/scans/2024/12/STU-00253_02.png,False
+PT-1396,CLN-03,2024-05-25,26,No,,,27.71,{},2024-05-25,69.40,245.20,72.90,43.30,GE Healthcare,SG-09,/scans/2024/05/STU-00396_01.png,False
+PT-1403,CLN-05,2025-05-20,18,Yes,3030.00,Live Birth,29.14,{},2025-05-20,73.30,259.40,75.20,45.70,Samsung,SG-12,,False
+PT-1255,CLN-03,2025-08-19,20,Yes,2963.00,Live Birth,24.29,{},2025-08-19,66.10,223.80,66.70,38.70,GE Healthcare,SG-10,/scans/2025/08/STU-00255_01.png,False
+PT-1277,CLN-03,2025-03-13,30,Low,3375.00,Stillbirth,23.80,{},2025-03-13,60.50,209.70,67.20,36.50,Philips,SG-01,,False
+PT-1179,CLN-04,2025-02-18,21,No,3892.00,Stillbirth,34.29,"{'twin': False, 'presentation': 'transverse'}",2025-02-18,81.60,287.50,87.30,47.00,Philips,SG-03,/scans/2025/02/STU-00179_02.png,False
+PT-1282,CLN-01,2024-07-25,20,No,,,26.43,{},2024-07-25,67.40,234.60,67.70,40.30,Philips,SG-03,/scans/2024/07/STU-00282_03.png,False
+PT-1238,CLN-04,2025-07-15,33,No,3442.00,Live Birth,34.80,{},2025-07-15,76.70,276.70,83.70,49.80,Philips,SG-08,/scans/2025/07/STU-00238_02.png,False
+PT-1238,CLN-04,2025-07-15,33,No,3442.00,Live Birth,34.80,{},2025-07-15,85.90,299.20,84.70,48.20,Philips,SG-06,/scans/2025/07/STU-00238_01.png,False
+PT-1130,CLN-07,2025-05-16,34,Yes,,,19.60,{},2025-05-16,54.50,185.50,55.30,32.60,Samsung,SG-03,/scans/2025/05/STU-00130_03.png,True
+PT-1145,CLN-02,2024-03-29,42,,3116.00,Stillbirth,23.60,{},2024-03-29,59.90,210.10,57.60,33.20,Samsung,SG-13,/scans/2024/03/STU-00145_02.png,False
+,CLN-03,2024-11-15,39,No,3052.00,Live Birth,24.14,{},2024-11-15,63.80,226.60,62.10,35.00,Philips,SG-03,/scans/2024/11/STU-00336_02.png,False
+PT-1134,CLN-06,2024-09-10,37,No,2991.00,Live Birth,28.71,{},2024-09-10,74.30,254.40,77.30,40.20,Philips,SG-13,/scans/2024/09/STU-00134_01.png,False
+PT-1204,CLN-03,2025-06-22,18,Normal,2848.00,Live Birth,25.43,"{'twin': False, 'presentation': 'breech'}",2025-06-22,62.30,217.00,70.40,37.30,Canon Medical,SG-11,,False
+PT-1256,CLN-07,2024-02-27,22,No,1979.00,Stillbirth,22.00,{},2024-02-27,58.60,205.70,64.20,33.70,GE Healthcare,SG-06,/scans/2024/02/STU-00256_03.png,False
+PT-1073,CLN-07,2024-07-23,36,Low,3595.00,Live Birth,32.86,{},2024-07-23,79.90,282.90,84.30,48.30,Philips,SG-04,/scans/2024/07/STU-00073_01.png,False
+PT-1397,CLN-04,2024-01-30,27,Yes,2826.00,Live Birth,22.00,{},2024-01-30,61.70,215.80,69.60,31.90,Philips,SG-03,/scans/2024/01/STU-00397_02.png,False
+PT-1038,CLN-05,2025-10-29,42,Yes,3431.00,Live Birth,,{},2025-10-29,66.60,233.90,69.70,40.00,Samsung,SG-09,/scans/2025/10/STU-00038_02.png,False
+PT-1001,CLN-06,2024-03-14,28,Normal,3138.00,Live Birth,27.00,"{'twin': False, 'presentation': 'cephalic'}",2024-03-14,70.00,250.50,68.00,39.90,Samsung,SG-15,/scans/2024/03/STU-00001_02.png,False
+PT-1206,CLN-05,2024-03-25,42,Yes,2584.00,Live Birth,,"{'twin': False, 'presentation': 'breech'}",2024-03-25,58.20,203.70,60.10,30.40,Canon Medical,SG-03,/scans/2024/03/STU-00206_01.png,False
+PT-1010,CLN-05,2025-11-08,27,Yes,3790.00,Live Birth,26.86,{},2025-11-08,65.90,229.40,72.80,41.90,GE Healthcare,SG-11,/scans/2025/11/STU-00010_01.png,False
+PT-1439,CLN-01,2024-05-07,36,High,2513.00,Stillbirth,13.57,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,44.70,156.50,41.90,25.70,Canon Medical,SG-08,/scans/2024/05/STU-00439_03.png,True
+PT-1439,CLN-01,2024-05-07,36,High,2513.00,Stillbirth,13.57,"{'twin': False, 'presentation': 'transverse'}",2024-05-07,41.80,152.40,45.30,19.80,Canon Medical,SG-06,/scans/2024/05/STU-00439_01.png,True
+PT-1314,CLN-02,2024-01-30,34,Yes,3366.00,Live Birth,31.00,"{'twin': False, 'presentation': 'cephalic'}",2024-01-30,76.40,264.30,80.00,46.10,Canon Medical,SG-02,/scans/2024/01/STU-00314_02.png,False

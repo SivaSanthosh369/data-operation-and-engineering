@@ -254,25 +254,25 @@ def clean_studies(studies):
     ]
 
     # studies["birth_weight_gms"] = studies["birth_weight_g"].apply(normalize_birth_weight)
-    studies["birth_weight_gms"] = [
+    studies["birth_weight_g"] = [
     normalize_birth_weight(study_id, birth_weight_g)
     for study_id, birth_weight_g in zip(studies["study_id"], studies["birth_weight_g"])
     ]
 
     # studies["outcome_normalized"] = studies["outcome"].apply(normalize_outcome)
-    studies["outcome_normalized"] = [
+    studies["outcome"] = [
         normalize_outcome(study_id, outcome)
         for study_id, outcome in zip(studies["study_id"], studies["outcome"])
     ]
 
     # studies["risk_flag__normalized"] = studies["risk_flag"].apply(normalize_risk_flag)
-    studies["risk_flag_normalized"] = [
+    studies["risk_flag"] = [
     normalize_risk_flag(study_id, risk_flag)
     for study_id, risk_flag in zip(studies["study_id"], studies["risk_flag"])
     ]
 
     
-    studies["scan_date_parsed"] = pd.to_datetime(studies["scan_date"],format="mixed",errors="coerce",utc=True).dt.date
+    studies["scan_date"] = pd.to_datetime(studies["scan_date"],format="mixed",errors="coerce",utc=True).dt.date
     return studies
 
 
@@ -281,7 +281,7 @@ def clean_biometry(biometry):
     # biometry["device_manufacturer_clean"] = biometry["device_manufacturer"].apply(
     #     normalize_device_manufacturer
     # )
-    biometry["device_manufacturer_clean"] = [
+    biometry["device_manufacturer"] = [
         normalize_device_manufacturer(study_id, device_manufacturer)
         for study_id, device_manufacturer in zip(biometry["study_id"], biometry["device_manufacturer"])
     ]
@@ -386,7 +386,34 @@ def main():
     quality_report = pd.DataFrame(data_quality_issues)
     quality_report.to_csv("quality_report.csv", index=False)
 
-    merged.to_csv("analysis_ready.csv", index=False)
+    required_columns = [
+    "patient_id",
+    "clinic_id",
+    "scan_date",
+    "maternal_age",
+    "risk_flag",
+    "birth_weight_g",
+    "outcome",
+    "gestational_age_weeks",
+    "delivery_context",
+    "scan_date",
+    "bpd_mm",
+    "hc_mm",
+    "ac_mm",
+    "fl_mm",
+    "device_manufacturer",
+    "sonographer_id",
+    "image_path",
+    "early_review_flag"
+]
+
+
+    merged[required_columns].to_csv(
+        "analysis_ready.csv",
+        index=False,
+        float_format="%.2f")
+
+    
     plot_clinic_summary(summary)
     print("\nWrote analysis_ready.csv and clinic_summary.png")
 
