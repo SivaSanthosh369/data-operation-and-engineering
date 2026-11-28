@@ -113,6 +113,76 @@ def normalize_gestational_age(ga_raw):
     except ValueError as e:
         return np.nan
 
+def normalize_birth_weight(value):
+
+    if pd.isna(value):
+        return np.nan
+
+    try:
+        value = float(value)
+    except Exception as e:
+        return np.nan
+
+    # Invalid negative values
+    if value <= 0:
+        return np.nan
+        
+
+    # Values below 100 assumed to be kilograms
+    if value < 100:
+        return round(value * 1000)
+
+    # Values 100 or above assumed to be grams
+    return round(value)
+
+
+def normalize_outcome(value):
+
+    if pd.isna(value):
+        return np.nan
+
+    value = str(value).strip().lower()
+
+    # Normalize live birth variations
+    if "live" in value:
+        return "Live Birth"
+    # Normalize stillbirth variations
+    elif "still" in value:
+        return "Stillbirth"
+    else:
+        return np.nan
+
+
+def normalize_risk_flag(value):
+
+    if pd.isna(value):
+        return np.nan
+
+    value = str(value).strip().lower()
+
+    # Positive flags
+    if value in ["y", "yes", "1"]:
+        return "Yes"
+
+    # Negative flags
+    elif value in ["n", "no", "0"]:
+        return "No"
+
+    # Risk categories
+    elif value == "normal":
+        return "Normal"
+
+    elif value == "low":
+        return "Low"
+
+    elif value == "high":
+        return "High"
+
+    else: 
+        return np.NaN
+        
+
+
 
 def normalize_device_manufacturer(name_raw):
     """Collapse manufacturer name variants down to a canonical label."""
@@ -137,7 +207,10 @@ def clean_studies(studies):
         normalize_gestational_age
     )
     studies["delivery_context"] = studies["notes"].apply(parse_notes)
-    studies["scan_date_parsed"] = pd.to_datetime(studies["scan_date"], errors="coerce")
+    studies["birth_weight_gms"] = studies["birth_weight_g"].apply(normalize_birth_weight)
+    studies["outcome_normalized"] = studies["outcome"].apply(normalize_outcome)
+    studies["risk_flag__normalized"] = studies["risk_flag"].apply(normalize_risk_flag)
+    studies["scan_date_parsed"] = pd.to_datetime(studies["scan_date"],format="mixed",errors="coerce",utc=True).dt.date
     return studies
 
 
