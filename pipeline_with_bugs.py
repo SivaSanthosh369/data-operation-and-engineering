@@ -30,6 +30,30 @@ import pandas as pd
 STUDIES_PATH = "patient_studies.csv"
 BIOMETRY_PATH = "fetal_biometry.csv"
 
+data_quality_issues = []
+#log_issue(record_id,issue_type,column_name,original_value,error_detail,action_taken,review_status)
+
+
+def log_issue(
+    record_id,
+    issue_type,
+    column_name,
+    original_value,
+    error_detail,
+    action_taken,
+    review_status
+):
+
+    data_quality_issues.append({
+        "record_id": record_id,
+        "issue_type": issue_type,
+        "column_name": column_name,
+        "original_value": str(original_value),
+        "error_detail": error_detail,
+        "action_taken": action_taken,
+        "review_status": review_status
+    })
+
 
 def load_data(studies_path, biometry_path):
     studies = pd.read_csv(studies_path)
@@ -37,7 +61,7 @@ def load_data(studies_path, biometry_path):
     return studies, biometry
 
 
-def parse_notes(notes_raw):
+def parse_notes(study_id,notes_raw):
     """
     Some `notes` values contain a JSON blob with delivery context
     (twin pregnancy, fetal presentation). Extract it into a dict;
@@ -62,16 +86,18 @@ def parse_notes(notes_raw):
 
             try:
                 cleaned_text = json.loads(cleaned_text)
+                log_issue(study_id,"json structure","notes",text,e,"repaired","needs review")
                 return cleaned_text
                 
             
             except json.JSONDecodeError as e:
+                log_issue(study_id,"json structure","notes",text,e,"{} returned","needs review")
                 return {}
 
     return {}
 
 
-def normalize_gestational_age(ga_raw):
+def normalize_gestational_age(study_id,ga_raw):
     """
     Convert the many gestational-age formats we receive from clinics into
     decimal weeks:
@@ -98,10 +124,12 @@ def normalize_gestational_age(ga_raw):
         value = float(ga_str)
     except ValueError as e:
         print("error while datatype conversion")
+        log_issue(study_id,"data type error","gestational_age_weeks",ga_str,e,"set to NaN","needs review")
         return np.nan
 
     # Negative values are invalid
     if value < 0:
+        log_issue(study_id,"data type error","gestational_age_weeks",value,"negative number in non negative column","set to NaN","needs review")
         return np.nan
 
     # Values greater than 40 are assumed to be days
@@ -111,9 +139,12 @@ def normalize_gestational_age(ga_raw):
     try:
         return float(ga_str)
     except ValueError as e:
+        log_issue(study_id,"data type error","gestational_age_weeks",value,e,"set to NaN","needs review")
         return np.nan
 
-def normalize_birth_weight(value):
+
+
+def normalize_birth_weight(study_id,value):
 
     if pd.isna(value):
         return np.nan
@@ -121,10 +152,12 @@ def normalize_birth_weight(value):
     try:
         value = float(value)
     except Exception as e:
+        log_issue(study_id,"data type issue","birth_weight_g",value,e,"NaN returned","needs review")
         return np.nan
 
     # Invalid negative values
     if value <= 0:
+        log_issue(study_id,"data type issue","birth_weight_g",value,"0 or negative value","NaN returned","needs review")
         return np.nan
         
 
@@ -136,7 +169,7 @@ def normalize_birth_weight(value):
     return round(value)
 
 
-def normalize_outcome(value):
+def normalize_outcome(study_id,value):
 
     if pd.isna(value):
         return np.nan
@@ -150,10 +183,11 @@ def normalize_outcome(value):
     elif "still" in value:
         return "Stillbirth"
     else:
+        log_issue(study_id,"unexpected value","outcome",value,"unexpected value","returned NaN","needs review")
         return np.nan
 
 
-def normalize_risk_flag(value):
+def normalize_risk_flag(study_id,value):
 
     if pd.isna(value):
         return np.nan
@@ -178,13 +212,14 @@ def normalize_risk_flag(value):
     elif value == "high":
         return "High"
 
-    else: 
+    else:
+        log_issue(study_id,"unexpected value","risk_flag",value,"unexpected value","returned NaN","needs review")
         return np.NaN
         
 
 
 
-def normalize_device_manufacturer(name_raw):
+def normalize_device_manufacturer(study_id,name_raw):
     """Collapse manufacturer name variants down to a canonical label."""
     if pd.isna(name_raw):
         return "Unknown"
@@ -198,27 +233,59 @@ def normalize_device_manufacturer(name_raw):
     elif "canon" in name:
         return "Canon Medical"
     else:
+        log_issue(study_id,"unexpected value","device_manufacturer",name,"unexpected value","returned NaN","needs review")
         return np.nan
 
 
 def clean_studies(studies):
     studies = studies.copy()
-    studies["gestational_age_weeks"] = studies["gestational_age_at_scan"].apply(
-        normalize_gestational_age
-    )
-    studies["delivery_context"] = studies["notes"].apply(parse_notes)
-    studies["birth_weight_gms"] = studies["birth_weight_g"].apply(normalize_birth_weight)
-    studies["outcome_normalized"] = studies["outcome"].apply(normalize_outcome)
-    studies["risk_flag__normalized"] = studies["risk_flag"].apply(normalize_risk_flag)
+    # studies["gestational_age_weeks"] = studies["gestational_age_at_scan"].apply(
+    #     normalize_gestational_age
+    # )
+    studies["gestational_age_weeks"] = [
+    normalize_gestational_age(study_id,gestational_age_at_scan)
+    for study_id, gestational_age_at_scan in zip(studies["study_id"], studies["gestational_age_at_scan"])
+    ]
+
+    # studies["delivery_context"] = studies["notes"].apply(parse_notes)
+    studies["delivery_context"] = [
+    parse_notes(study_id, notes)
+    for study_id, notes in zip(studies["study_id"], studies["notes"])
+    ]
+
+    # studies["birth_weight_gms"] = studies["birth_weight_g"].apply(normalize_birth_weight)
+    studies["birth_weight_gms"] = [
+    normalize_birth_weight(study_id, birth_weight_g)
+    for study_id, birth_weight_g in zip(studies["study_id"], studies["birth_weight_g"])
+    ]
+
+    # studies["outcome_normalized"] = studies["outcome"].apply(normalize_outcome)
+    studies["outcome_normalized"] = [
+        normalize_outcome(study_id, outcome)
+        for study_id, outcome in zip(studies["study_id"], studies["outcome"])
+    ]
+
+    # studies["risk_flag__normalized"] = studies["risk_flag"].apply(normalize_risk_flag)
+    studies["risk_flag_normalized"] = [
+    normalize_risk_flag(study_id, risk_flag)
+    for study_id, risk_flag in zip(studies["study_id"], studies["risk_flag"])
+    ]
+
+    
     studies["scan_date_parsed"] = pd.to_datetime(studies["scan_date"],format="mixed",errors="coerce",utc=True).dt.date
     return studies
 
 
 def clean_biometry(biometry):
     biometry = biometry.copy()
-    biometry["device_manufacturer_clean"] = biometry["device_manufacturer"].apply(
-        normalize_device_manufacturer
-    )
+    # biometry["device_manufacturer_clean"] = biometry["device_manufacturer"].apply(
+    #     normalize_device_manufacturer
+    # )
+    biometry["device_manufacturer_clean"] = [
+        normalize_device_manufacturer(study_id, device_manufacturer)
+        for study_id, device_manufacturer in zip(biometry["study_id"], biometry["device_manufacturer"])
+    ]
+
     return biometry
 
 
@@ -308,9 +375,16 @@ def main():
     )
     merged = flag_high_risk(merged, clinic_thresholds)
 
+    merged[["bpd_mm", "hc_mm", "ac_mm","fl_mm"]] = merged[["bpd_mm", "hc_mm", "ac_mm","fl_mm"]].apply(
+        pd.to_numeric, errors="coerce"
+    ).round(2)
+
     summary = summarize_by_clinic(merged)
     print("\nClinic summary:")
     print(summary.to_string(index=False))
+
+    quality_report = pd.DataFrame(data_quality_issues)
+    quality_report.to_csv("quality_report.csv", index=False)
 
     merged.to_csv("analysis_ready.csv", index=False)
     plot_clinic_summary(summary)
