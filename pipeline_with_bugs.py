@@ -119,15 +119,16 @@ def normalize_device_manufacturer(name_raw):
     if pd.isna(name_raw):
         return "Unknown"
     name = str(name_raw).strip().lower()
-    if "ge" in name:
+    if "ge" in name or "g.e" in name:
         return "GE Healthcare"
-    if "philips" in name:
+    elif "philips" in name:
         return "Philips"
-    if "samsung" in name:
+    elif "samsung" in name:
         return "Samsung"
-    if "canon" in name:
+    elif "canon" in name:
         return "Canon Medical"
-    return name.title()
+    else:
+        return np.nan
 
 
 def clean_studies(studies):
